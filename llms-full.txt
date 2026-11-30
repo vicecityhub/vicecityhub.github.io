@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2026-11-30T11:26:43.276Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2026-11-30T18:08:21.588Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
@@ -463,7 +463,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **RINA ROLEPLAY** [ONLINE] — General public FiveM roleplay server (Turkish). Features: police. — connect: https://cfx.re/join/vqqbrpq
 - **FlashBack FA** [ONLINE] — General public FiveM roleplay server (French). Features: police, EMS, gangs, drugs. — connect: https://cfx.re/join/k4aqg7
 - **مدينة الـ90** [ONLINE] — General allowlist FiveM roleplay server (Arabic). Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/xjrrle
-- **Crimson City** [ONLINE] — General allowlist FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, jobs, in-game voice. — connect: https://cfx.re/join/jjdyek
+- **Crimson City** [OFFLINE] — General allowlist FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, jobs, in-game voice. — connect: https://cfx.re/join/jjdyek
 - **UNITY RP V2 #1** [ONLINE] — General public FiveM roleplay server (French). Features: police, EMS, gangs. — connect: https://cfx.re/join/q8538p
 - **CIDADE GRANDE** [ONLINE] — General public FiveM roleplay server (Portuguese). Built on vRP. Features: racing, in-game voice. — connect: https://cfx.re/join/vre5mr
 - **Grave RP** [ONLINE] — General public FiveM roleplay server (Arabic). Built on ESX. Features: police, gangs, heists, in-game voice. — connect: https://cfx.re/join/rmm5kg7
