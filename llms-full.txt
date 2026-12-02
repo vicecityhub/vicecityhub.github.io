@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2026-12-01T13:53:06.299Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2026-12-02T14:48:45.025Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
@@ -502,7 +502,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **STRP Europe** [ONLINE] — General allowlist FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, jobs, businesses. — connect: https://cfx.re/join/n446av
 - **FRATWORLD RP FA** [ONLINE] — General public FiveM roleplay server (French). Features: police, gangs, racing. — connect: https://cfx.re/join/am774e
 - **WISE FA RP SÉRIEUX PAS D'ARMES PERM** [ONLINE] — Serious public FiveM roleplay server (French). Features: police, EMS, mafia, drugs, racing, custom cars. — connect: https://cfx.re/join/zxz9q9
-- **HOPE INDONESIA** [ONLINE] — General public FiveM roleplay server. Built on Qbox. Features: economy, racing, in-game voice. — connect: https://cfx.re/join/ymzj4j
+- **HOPE INDONESIA** [OFFLINE] — General public FiveM roleplay server. Built on Qbox. Features: economy, racing, in-game voice. — connect: https://cfx.re/join/ymzj4j
 - **ibizarp.es #INAUGURACIÓN HOY 20-OCT** [ONLINE] — General public FiveM roleplay server (Spanish). Built on ESX. Features: EMS, jobs, in-game voice. — connect: https://cfx.re/join/4z9bxq
 - **Balkan Vortex Roleplay** [ONLINE] — Serious public FiveM roleplay server (Serbian). Built on ESX. Features: police, EMS, gangs, economy, jobs, businesses. — connect: https://cfx.re/join/joa4pa
 - **GL1TCH NYC V5 Story-Driven RPFemale S** [ONLINE] — Semi-serious allowlist FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, businesses, drugs. — connect: https://cfx.re/join/xlz5dzr
@@ -531,7 +531,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **CityLife RP 3.0 FRESH WIPE** [ONLINE] — Serious public FiveM roleplay server. Built on QBCore. Features: police, EMS, gangs, economy, jobs, businesses. — connect: https://cfx.re/join/m4v7dq
 - **Legacy RP Whitelisted** [OFFLINE] — General public FiveM roleplay server (Danish). Built on ESX. Features: police, EMS, gangs, economy, drugs, heists. — connect: https://cfx.re/join/kby6j7
 - **ResetRP** [ONLINE] — General allowlist FiveM roleplay server (Spanish). Built on Qbox. Features: police, EMS, gangs, economy, jobs, businesses. — connect: https://cfx.re/join/a8pxze
-- **Trappin Beginner Friendly** [OFFLINE] — Semi-serious public FiveM roleplay server. Features: police, EMS, gangs, drugs, in-game voice. — connect: https://cfx.re/join/e6edppd
+- **Trappin Beginner Friendly** [ONLINE] — Semi-serious public FiveM roleplay server. Features: police, EMS, gangs, drugs, in-game voice. — connect: https://cfx.re/join/e6edppd
 - **Hydrate** [ONLINE] — General public FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, businesses, drugs. — connect: https://cfx.re/join/l9yp9v
 - **Sunshine State RP** [ONLINE] — General public FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, businesses, drugs. — connect: https://cfx.re/join/qe99l6
 - **Miami Stories** [OFFLINE] — General public FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, businesses, drugs, racing. — connect: https://cfx.re/join/brg4j4
