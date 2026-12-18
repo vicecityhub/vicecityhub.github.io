@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2026-12-18T11:54:38.523Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2026-12-18T17:17:56.875Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
@@ -456,7 +456,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **CIDADE NOBRE** [ONLINE] — General public FiveM roleplay server (Portuguese). Built on vRP. Features: racing, in-game voice. — connect: https://cfx.re/join/vxz4gq
 - **DIAMOND CITY RP SÉRIEUX GRANDE FAMILLE** [ONLINE] — General public FiveM roleplay server (French). Built on ESX. Features: police, EMS, gangs, mafia, economy, in-game voice. — connect: https://cfx.re/join/9oo7mm
 - **SlaxRP Romania** [ONLINE] — General public FiveM roleplay server (Romanian). Built on vRP. Features: police, EMS, economy, heists, in-game voice. — connect: https://cfx.re/join/jy9ekm
-- **مقاطعة بوليتو** [ONLINE] — General allowlist FiveM roleplay server (Arabic). Built on ESX. Features: police, EMS, economy, jobs, drugs, in-game voice. — connect: https://cfx.re/join/dm4rjq
+- **مقاطعة بوليتو** [OFFLINE] — General allowlist FiveM roleplay server (Arabic). Built on ESX. Features: police, EMS, economy, jobs, drugs, in-game voice. — connect: https://cfx.re/join/dm4rjq
 - **DISTRICT 99** [ONLINE] — General public FiveM roleplay server. Built on vRP. Features: racing, in-game voice. — connect: https://cfx.re/join/5dg4mr
 - **RIA ROLEPLAY NON-WHITELIST** [ONLINE] — General public FiveM roleplay server (Turkish). Built on QBCore. Features: police, EMS, economy, jobs, racing, in-game voice. — connect: https://cfx.re/join/zjvqmgd
 - **CIDADE SANTA** [ONLINE] — General public FiveM roleplay server (Portuguese). Built on vRP. Features: racing, in-game voice. — connect: https://cfx.re/join/ymkax5
@@ -488,7 +488,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **PRO4KINGS ROMANIA** [ONLINE] — General public FiveM roleplay server (Romanian). Built on vRP. Features: police, gangs, economy, drugs, in-game voice. — connect: https://cfx.re/join/y8p67j
 - **The 305** [ONLINE] — Semi-serious public FiveM roleplay server. Built on ESX. Features: police, EMS, economy, businesses, drugs, in-game voice. — connect: https://cfx.re/join/m44dlaa
 - **Focus Roleplay Balkan NAJBOLJI FPS** [ONLINE] — General public FiveM roleplay server (Serbian). Features: police, gangs. — connect: https://cfx.re/join/gad7odz
-- **77RP WL:OFF** [OFFLINE] — General public FiveM roleplay server (Polish). Features: police, EMS, gangs, economy, businesses, drugs. — connect: https://cfx.re/join/965vlm
+- **77RP WL:OFF** [ONLINE] — General public FiveM roleplay server (Polish). Features: police, EMS, gangs, economy, businesses, drugs. — connect: https://cfx.re/join/965vlm
 - **시그널ᆞSIGNAL** [ONLINE] — General public FiveM roleplay server (Korean). Features: police, gangs, economy, heists, in-game voice. — connect: https://cfx.re/join/gaagj8o
 - **HighLife Roleplay** [ONLINE] — Serious public FiveM roleplay server. Features: police, EMS, economy, jobs, drugs, custom cars. — connect: https://cfx.re/join/v87yoq
 - **VICEEEE CITY #SEASON 3** [OFFLINE] — General public FiveM roleplay server (Portuguese). Built on vRP. Features: police, EMS, racing, in-game voice. — connect: https://cfx.re/join/m44v84q
