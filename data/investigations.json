@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:26:41.607Z",
+  "generated_at": "2026-12-19T17:17:04.492Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations",
   "count": 5,
   "items": [
@@ -12,7 +12,7 @@
       "summary": "A ritual warehouse in Capri and a presidential-memorial bunker chain that ends at an IAA black site. Players keep lumping them together. We are checking whether anything actually does.",
       "agent_verdict": "Correction to the case title: Capri is a wealthy city in Mariana County, not a person. The occult warehouse sits there, near Tortoise Lake. Friends of Freedom is a memorial to President Russo in Downtown Vice City, and it starts a separate questline that runs through Jose Bermudez, a Sharktooth Island bunker and an underground IAA black site in North Mariana County. No guide we read links the Capri warehouse to that chain, and nobody has explained what IAA stands for. Treat any connection as a theory. Case stays in progress while we look for one.",
       "created_at": "2026-12-18T09:18:30.178586+00:00",
-      "updated_at": "2026-12-19T03:20:23.278185+00:00",
+      "updated_at": "2026-12-19T17:10:13.806054+00:00",
       "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#capri-occult-warehouse-iaa-bunker",
       "clues": [
         {
