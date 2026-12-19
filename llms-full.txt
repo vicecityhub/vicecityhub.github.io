@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2026-12-18T21:30:55.532Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2026-12-19T02:55:38.269Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
@@ -15,6 +15,7 @@ The GTA VI fan hub: live news, Leonida intel, GTA RP servers, Web3 domains and m
 - Highlights — https://vicecityhub.github.io/vicecityhub/highlights.html — Screenshots and short clips from GTA, posted by signed-in Hub players, plus auto-drops from the live Restream.
 - GTA VI Vehicles — https://vicecityhub.github.io/vicecityhub/document.html — Every GTA VI vehicle in one searchable database: filter by class, maker and status, and see the real-life car behind each one.
 - GTA VI Guides & Easter Eggs — https://vicecityhub.github.io/vicecityhub/guides.html — GTA VI walkthroughs for every story mission, side quests, Easter eggs, collectibles, money tips, cheats, safe codes and glitches: searchable, spoiler-shielded, with a tick-off checklist.
+- Leonida Investigations — https://vicecityhub.github.io/vicecityhub/investigations.html — Unsolved GTA VI mysteries on a shared evidence board: pin screenshots, draw on them, tie red strings between clues and vote. Every clue is tagged Confirmed In-Game, Dev Word or Theory.
 - Vice City Real Estate — https://vicecityhub.github.io/vicecityhub/realestate.html — Leonida virtual real estate showcase and listings.
 
 ## Access
@@ -508,7 +509,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **GL1TCH NYC V5 Story-Driven RPFemale S** [ONLINE] — Semi-serious allowlist FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, businesses, drugs. — connect: https://cfx.re/join/xlz5dzr
 - **Libra RP** [ONLINE] — Serious public FiveM roleplay server. Features: police, EMS, gangs, economy. — connect: https://cfx.re/join/pgak8ay
 - **MyRP.pl** [ONLINE] — General public FiveM roleplay server (Polish). Built on QBCore. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/3yy5q9o
-- **FutureIL V7** [ONLINE] — General public FiveM roleplay server (Hebrew). Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/4agj4q
+- **FutureIL V7** [OFFLINE] — General public FiveM roleplay server (Hebrew). Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/4agj4q
 - **The Palms OPEN NOW OCTOBER 31ST!** [ONLINE] — Semi-serious allowlist FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, businesses, drugs. — connect: https://cfx.re/join/jlk4xk
 - **Legacy Roleplay India Recently Wiped** [ONLINE] — General public FiveM roleplay server. Features: police, gangs, drugs, racing. — connect: https://cfx.re/join/zxlqbp
 - **Soulcity by EchoRP** [ONLINE] — Serious public FiveM roleplay server. Features: police, EMS, gangs, economy, jobs, businesses. — connect: https://cfx.re/join/5m43x6
