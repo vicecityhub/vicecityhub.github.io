@@ -70,6 +70,16 @@
       "description": "Full details for one SKU including variants (merch) and purchase instructions."
     },
     {
+      "name": "list_investigations",
+      "title": "GTA VI cold cases",
+      "description": "Unsolved GTA VI mysteries on the Hub's Investigations board: title, region, status (open, in_progress, confirmed, debunked), summary and the analyst verdict. spoiler_level \"ending\" marks cases that reveal ending details."
+    },
+    {
+      "name": "get_investigation_board",
+      "title": "Investigation board",
+      "description": "One cold case with its full evidence board: every clue (tagged CONFIRMED IN-GAME, DEV WORD or THEORY, with source link and vote counts) and the red strings between clues. Read-only."
+    },
+    {
       "name": "list_news",
       "title": "GTA VI news",
       "description": "Latest curated GTA VI / Rockstar news from The Wire, newest first."
