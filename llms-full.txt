@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2026-12-20T03:21:41.676Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2026-12-20T11:30:58.766Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
@@ -470,7 +470,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **UNITY RP V2 #1** [ONLINE] — General public FiveM roleplay server (French). Features: police, EMS, gangs. — connect: https://cfx.re/join/q8538p
 - **CIDADE GRANDE** [ONLINE] — General public FiveM roleplay server (Portuguese). Built on vRP. Features: racing, in-game voice. — connect: https://cfx.re/join/vre5mr
 - **Grave RP** [ONLINE] — General public FiveM roleplay server (Arabic). Built on ESX. Features: police, gangs, heists, in-game voice. — connect: https://cfx.re/join/rmm5kg7
-- **Apollo Networks** [ONLINE] — General public FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/ddvr9j
+- **Apollo Networks** [OFFLINE] — General public FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/ddvr9j
 - **REDSIDE RP V5** [ONLINE] — Serious public FiveM roleplay server (French). Features: police, EMS, gangs, mafia, economy, jobs. — connect: https://cfx.re/join/k7lrad
 - **مقاطعة العاذرية** [OFFLINE] — General public FiveM roleplay server (Arabic). Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/eqz73a
 - **OsloRP** [OFFLINE] — General allowlist FiveM roleplay server (Polish). Built on ESX. Features: police, EMS, gangs, economy, jobs, racing. — connect: https://cfx.re/join/y99l65j
@@ -488,7 +488,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **Fat Duck Gaming** [ONLINE] — Serious public FiveM roleplay server. Features: police, EMS, gangs, economy, jobs, businesses. — connect: https://cfx.re/join/3y3jjr
 - **SPAINROL OFICIAL LO QUE QUEDA DE ROL** [ONLINE] — General public FiveM roleplay server (Spanish). Built on ESX. Features: police, EMS, in-game voice. — connect: https://cfx.re/join/epzqqm
 - **LAC The First Generation** [ONLINE] — General public FiveM roleplay server (Korean). Features: police, EMS. — connect: https://cfx.re/join/rz4o6g
-- **PRO4KINGS ROMANIA** [ONLINE] — General public FiveM roleplay server (Romanian). Built on vRP. Features: police, gangs, economy, drugs, in-game voice. — connect: https://cfx.re/join/y8p67j
+- **PRO4KINGS ROMANIA** [OFFLINE] — General public FiveM roleplay server (Romanian). Built on vRP. Features: police, gangs, economy, drugs, in-game voice. — connect: https://cfx.re/join/y8p67j
 - **The 305** [ONLINE] — Semi-serious public FiveM roleplay server. Built on ESX. Features: police, EMS, economy, businesses, drugs, in-game voice. — connect: https://cfx.re/join/m44dlaa
 - **Focus Roleplay Balkan NAJBOLJI FPS** [ONLINE] — General public FiveM roleplay server (Serbian). Features: police, gangs. — connect: https://cfx.re/join/gad7odz
 - **77RP WL:OFF** [ONLINE] — General public FiveM roleplay server (Polish). Features: police, EMS, gangs, economy, businesses, drugs. — connect: https://cfx.re/join/965vlm
