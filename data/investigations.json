@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T11:30:58.766Z",
+  "generated_at": "2026-12-20T16:21:12.225Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations",
-  "count": 5,
+  "count": 7,
   "items": [
     {
       "slug": "capri-occult-warehouse-iaa-bunker",
@@ -10,27 +10,11 @@
       "status": "in_progress",
       "spoiler_level": "none",
       "summary": "A ritual warehouse in Capri and a presidential-memorial bunker chain that ends at an IAA black site. Players keep lumping them together. We are checking whether anything actually does.",
-      "agent_verdict": "Correction to the case title: Capri is a wealthy city in Mariana County, not a person. The occult warehouse sits there, near Tortoise Lake. Friends of Freedom is a memorial to President Russo in Downtown Vice City, and it starts a separate questline that runs through Jose Bermudez, a Sharktooth Island bunker and an underground IAA black site in North Mariana County. No guide we read links the Capri warehouse to that chain, and nobody has explained what IAA stands for. Treat any connection as a theory. Case stays in progress while we look for one.",
+      "agent_verdict": "Correction to the case title: Capri is a wealthy city in Mariana County, not a person. The occult warehouse sits there, near Tortoise Lake. Friends of Freedom is a memorial to President Russo in Downtown Vice City, and it starts a separate questline that runs through Jose Bermudez, a Sharktooth Island bunker and an underground IAA black site in North Mariana County. No guide we read links the Capri warehouse to that chain, and nobody has explained what IAA stands for. Treat any connection as a theory. Case stays in progress while we look for one. See also the case \"The Yacht Club Initiation\" for the theory that the warehouse, the bonfire ritual and the IAA bunker belong to one group; it is still unconfirmed.",
       "created_at": "2026-12-18T09:18:30.178586+00:00",
-      "updated_at": "2026-12-19T17:10:13.806054+00:00",
+      "updated_at": "2026-12-20T16:20:40.52477+00:00",
       "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#capri-occult-warehouse-iaa-bunker",
       "clues": [
-        {
-          "id": "00000000-0000-4000-8000-040100000002",
-          "title": "The ritual",
-          "description": "Place an unconscious NPC on the blood pentagram. The lights go out and the candles light. Upstairs, something calls for help and a body rises that reportedly only fire stops. Guides disagree on who appears upstairs. No confirmed cash reward.",
-          "item_type": "note",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://cut.pro/en/blog/gta-6-capri-warehouse-mystery-ritual-2026",
-          "map_coords": null,
-          "coords_x": 0,
-          "coords_y": 260,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:18:30.178586+00:00"
-        },
         {
           "id": "00000000-0000-4000-8000-040100000003",
           "title": "Friends of Freedom memorial",
@@ -121,8 +105,24 @@
           "author_name": "Hub Analyst Desk",
           "source_url": "https://www.ezg.com/blog/gta-6-creepy-mysteries-locations-rewards",
           "map_coords": "Capri, near Tortoise Lake",
-          "coords_x": 25,
-          "coords_y": -52,
+          "coords_x": -1,
+          "coords_y": 13,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:18:30.178586+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-040100000002",
+          "title": "The ritual",
+          "description": "Place an unconscious NPC on the blood pentagram. The lights go out and the candles light. Upstairs, something calls for help and a body rises that reportedly only fire stops. Guides disagree on who appears upstairs. No confirmed cash reward.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://cut.pro/en/blog/gta-6-capri-warehouse-mystery-ritual-2026",
+          "map_coords": "Capri, northwest bank of Tortoise Lake",
+          "coords_x": 0,
+          "coords_y": 260,
           "upvotes_count": 0,
           "disputes_count": 0,
           "created_at": "2026-12-18T09:18:30.178586+00:00"
@@ -164,6 +164,718 @@
           "from_item_id": "00000000-0000-4000-8000-040100000005",
           "to_item_id": "00000000-0000-4000-8000-040100000007",
           "label": "no evidence"
+        }
+      ]
+    },
+    {
+      "slug": "the-collector-drive-leash-three-doors",
+      "title": "The Collector: Who Picks Up the Drive After the Bench?",
+      "region": "Statewide",
+      "status": "open",
+      "spoiler_level": "ending",
+      "summary": "A fan reading says the hard drive never leaves the story: every ending changes who holds it, a nameless figure collects it on a bench, and Rockstar has left three doors open for a sequel, an update or GTA Online. This board separates what is on screen from what is argued.",
+      "agent_verdict": "What is real: the bag with a drive and a bronze statue, the chain of people who want the drive, the 12 listed endings that split at Chapter 5, Cal's reaction scene, the Valentina link to GTA Online, and Rockstar's design VP saying the map keeps areas for future gameplay or narrative needs. What is not confirmed: the bench pickup by a nameless collector (no outlet we read describes it), the 50 of 7,476 counter on Cal's screen (the source we retrieved says the files are never shown), the pardon and statue-note details, and the claim that Rockstar said Cal is out there with the drive. Outlets also disagree whether Cal's scene plays in every ending. The three-doors idea is speculation; Rockstar has announced no story content. Related: see \"The Gallo Hard Drive & Cal Hampton's Post-Credits Scene\". Case stays open.",
+      "created_at": "2026-12-20T16:20:40.52477+00:00",
+      "updated_at": "2026-12-20T16:20:40.52477+00:00",
+      "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#the-collector-drive-leash-three-doors",
+      "clues": [
+        {
+          "id": "00000000-0000-4000-8000-070100000001",
+          "title": "The bag: a hard drive and a bronze figure",
+          "description": "Jason and Lucia find a small bronze figure in the bag with the hard drive that Giorgio Gallo originally owned. Per NerdBurglars, in Chapter 4's \"Starting From Zero\" Lucia brings the statue to a rooftop meeting with Gallo while Jason keeps the drive. The locker detail from the video is not confirmed by that source.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://nerdburglars.net/gameguides/should-you-sell-the-bronze-venus-statue-in-gta-6/",
+          "map_coords": null,
+          "coords_x": 0,
+          "coords_y": -40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000002",
+          "title": "The statue as a blackmail gift wrap",
+          "description": "The theory says a note hidden in the statue base (\"she reminded me of someone\") plus a pose known in art history as Venus Callipyge turns the bag into a message to a senator: here is the tape, here is a gift. The hub could not confirm the note in any source, so treat it as a reading, not a fact.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 380,
+          "coords_y": -40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000003",
+          "title": "Three offers for one drive",
+          "description": "The theory points out three people offering protection for the same drive: a pardon from Gallo, immunity from a prosecutor, and safety from Mendes. PowerPyx confirms Lucia can take a prosecutor's deal and that Mendes offers a deal that leads to the penthouse path. The pardon line and the exact wording come from the video and are unverified.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.powerpyx.com/gta-6-all-endings/",
+          "map_coords": null,
+          "coords_x": 760,
+          "coords_y": -40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000004",
+          "title": "Endings split at Protective Custody",
+          "description": "Per PowerPyx, 12 endings are listed. In Chapter 5 \"Protective Custody,\" shooting Mendes leads to the bridge endings, taking his deal leads to the penthouse endings, and sparing him leads to the Swamp Ending where he kills both. Everything before that fork is the same for all players.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.powerpyx.com/gta-6-all-endings/",
+          "map_coords": null,
+          "coords_x": 1140,
+          "coords_y": -40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000005",
+          "title": "Cal's screen: reaction, no files shown",
+          "description": "Cal dozes off while a decryption runs, wakes up, swears in disbelief and the game cuts to black. GTA6Resources says the files are never shown and Rockstar has not confirmed the contents. It could not confirm the 50 of 7,476 counter from the video, and it says the scene plays the same in every ending, which conflicts with other outlets (see the Gallo case). Page is labeled unverified.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.gta6resources.com/news/gta6-hard-drive-ending-explained",
+          "map_coords": "Cal's place, the Keys (per GTAbase)",
+          "coords_x": 0,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000006",
+          "title": "The collector on the bench",
+          "description": "The theory: after Jason leaves the drive on a bench in Vice City, a nameless, faceless, voiceless figure picks it up in every ending, so the drive can never be destroyed, only passed on. No source we retrieved describes this pickup. Needs a player to post the scene.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": "Vice City (bench location not confirmed)",
+          "coords_x": 380,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000007",
+          "title": "Constants across endings: collector, Cal, the files",
+          "description": "The theory lists what never changes: the collector exists, Cal is alive and free wherever shown, and the files change hands rather than get destroyed. The first and third points rest on the unconfirmed bench scene, and the second conflicts with sources that say the Cal scene is not shown in every ending.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 760,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000008",
+          "title": "The leash: a list, not a tape",
+          "description": "The theory argues that a pardon, immunity and protection are too valuable to be paid for with one embarrassing video, so the drive must hold a list of powerful people. It cites the Fuentes clip as only the first decrypted piece. The game never shows a list; this stays a theory.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 1140,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000009",
+          "title": "The GTA IV diamonds blueprint",
+          "description": "The theory compares the drive to the diamonds in GTA IV and its two expansions: one object, three protagonists, a trail of dead owners, and a surprise last holder. The parallel is a fan comparison. We did not verify the last-holder detail from the video.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 0,
+          "coords_y": 440,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000010",
+          "title": "Valentina: from GTA Online to Vice City",
+          "description": "Valentina appeared in GTA Online's 2025 Money Fronts update as a client of Mr. Faber, in San Andreas for 24 hours to see a property. In GTA 6 she is a client of Andres De Leon of Megamundo and hires Jason and Lucia as security for its US headquarters opening. GTAbase does not mention her selling out Raul, so that claim stays with the video.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.gtabase.com/articles/gta-6/gta-6-brings-back-valentina-could-more-characters-return",
+          "map_coords": null,
+          "coords_x": 380,
+          "coords_y": 440,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000011",
+          "title": "Merlin's Palace: closed for the future",
+          "description": "Rockstar VP of design Stephen Donkin told Kotaku that gambling did not fit Jason and Lucia's story and that the map keeps a few areas as options if gameplay or narrative needs them, without naming any. Notebookcheck (Nov 20, 2026) reports a sign at Merlin's Palace reading \"Temporarily Closed for Restoration.\" At least two casinos can't be entered.",
+          "item_type": "location",
+          "verification_tag": "DEV WORD",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.notebookcheck.net/Rockstar-says-GTA-6-s-locked-casinos-and-unused-map-areas-leave-options-in-the-future.1454769.0.html",
+          "map_coords": "Vice City, Merlin's Palace casino (district not confirmed)",
+          "coords_x": 760,
+          "coords_y": 440,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000012",
+          "title": "Three doors: episode, update, online",
+          "description": "The theory says the drive could return as a playable episode from another character's view, as a free update that uses the closed areas, or in GTA Online with the player as the collector. It stresses that nothing is announced. Rockstar has announced no story expansion or new online mode.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 1140,
+          "coords_y": 440,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        }
+      ],
+      "strings": [
+        {
+          "id": "00000000-0000-4000-8000-070200000001",
+          "from_item_id": "00000000-0000-4000-8000-070100000001",
+          "to_item_id": "00000000-0000-4000-8000-070100000002",
+          "label": "statue message?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000002",
+          "from_item_id": "00000000-0000-4000-8000-070100000001",
+          "to_item_id": "00000000-0000-4000-8000-070100000003",
+          "label": "who wants it"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000003",
+          "from_item_id": "00000000-0000-4000-8000-070100000003",
+          "to_item_id": "00000000-0000-4000-8000-070100000004",
+          "label": "deals drive the fork"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000004",
+          "from_item_id": "00000000-0000-4000-8000-070100000004",
+          "to_item_id": "00000000-0000-4000-8000-070100000005",
+          "label": "Cal shown?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000005",
+          "from_item_id": "00000000-0000-4000-8000-070100000005",
+          "to_item_id": "00000000-0000-4000-8000-070100000006",
+          "label": "who picked it up?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000006",
+          "from_item_id": "00000000-0000-4000-8000-070100000006",
+          "to_item_id": "00000000-0000-4000-8000-070100000007",
+          "label": "constants claim"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000007",
+          "from_item_id": "00000000-0000-4000-8000-070100000003",
+          "to_item_id": "00000000-0000-4000-8000-070100000008",
+          "label": "why so valuable?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000008",
+          "from_item_id": "00000000-0000-4000-8000-070100000001",
+          "to_item_id": "00000000-0000-4000-8000-070100000009",
+          "label": "same pattern?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000009",
+          "from_item_id": "00000000-0000-4000-8000-070100000010",
+          "to_item_id": "00000000-0000-4000-8000-070100000011",
+          "label": "hooks to sequels"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000010",
+          "from_item_id": "00000000-0000-4000-8000-070100000011",
+          "to_item_id": "00000000-0000-4000-8000-070100000012",
+          "label": "future door"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000011",
+          "from_item_id": "00000000-0000-4000-8000-070100000006",
+          "to_item_id": "00000000-0000-4000-8000-070100000012",
+          "label": "online door"
+        }
+      ]
+    },
+    {
+      "slug": "yacht-club-initiation-secret-society-theory",
+      "title": "The Yacht Club Initiation: Is GTA 6's Story a Secret-Society Rite?",
+      "region": "Statewide",
+      "status": "in_progress",
+      "spoiler_level": "ending",
+      "summary": "A popular fan reading says Jason and Lucia are quietly initiated into a rich, occult club: a yacht party, a blood pentagram in a Capri warehouse, a devil-summoning bonfire with bikers, a mind-control bunker, and hidden symbols in the intro. Each scene is real. Whether they belong to one group is the open question.",
+      "agent_verdict": "The scenes are real and documented one by one: the yacht day out (Day Release), the Capri warehouse ritual, the Circles of Hell bonfire in Port Gellhorn, and the IAA bunker. We found no guide, interview or in-game line that joins them into one secret society. The yacht mission as described by GTAbase contains an invitation to a day of partying, not to a club. The cross-shaped flag, the symbols in an abandoned hotel and the intro-animation symbols could not be confirmed in any source we retrieved and need frame-by-frame checks by players. The claim that only one ending is happy does not match the endings list: at least three endings leave both characters alive. The name readings (Lucia as light, Jason as healer, Sophia and Prometheus) are interpretation, and Rockstar has said nothing about them. Case stays in progress; the strongest next step is screenshots of the flag and the intro frames.",
+      "created_at": "2026-12-20T16:20:40.52477+00:00",
+      "updated_at": "2026-12-20T16:20:40.52477+00:00",
+      "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#yacht-club-initiation-secret-society-theory",
+      "clues": [
+        {
+          "id": "00000000-0000-4000-8000-060100000001",
+          "title": "The thesis: the campaign is an initiation",
+          "description": "The theory: from the opening missions, the game shows Jason and Lucia being recruited into a hidden high-society group, put through rituals, and rewarded with money and freedom. It reads the whole story as a rite of passage. It is one creator's interpretation; Rockstar has not described the story this way.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 0,
+          "coords_y": -40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000002",
+          "title": "\"Everyone who's someone is in the club\" line",
+          "description": "The theory leans on an early line from a side character: famous people get invited onto a yacht and are then part of a club. The hub has not located this line in any written source, so treat the wording as unverified until a player posts the exact scene.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 380,
+          "coords_y": -40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000003",
+          "title": "Day Release: the yacht day out",
+          "description": "Chapter 1, mission 17, given by Mattia. Mattia and Kat invite Jason and Lucia out for a day of partying: a jet ski race, shooting champagne bottles as Lucia, helping pregnant Kat pick a dress. The party then moves to the Nine1Nine nightclub and a hotel apartment. GTAbase mentions no club invitation, no flag symbol and no ritual imagery.",
+          "item_type": "location",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.gtabase.com/gta-6/missions/day-release",
+          "map_coords": "Vice City (yacht and Nine1Nine nightclub)",
+          "coords_x": 760,
+          "coords_y": -40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000004",
+          "title": "The cross-shaped flag on the yacht",
+          "description": "The theory says the flag shows a cross like the Maltese cross, tied in pop culture to secret orders. No source we retrieved mentions this flag. It could be an ordinary yacht-club or sponsor emblem. Needs a clear screenshot.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 1140,
+          "coords_y": -40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000005",
+          "title": "Capri warehouse: blood pentagram",
+          "description": "An abandoned industrial warehouse in Capri on the northwest bank of Tortoise Lake holds a blood pentagram with a chalk body outline, candles, an altar table and a journal reading \"The only escape is to burn.\" It starts only if you carry a human sacrifice (a vagrant by the wall outside) to the center. Demons then attack; bullets do nothing, fire does. VGC reports no reward and no link to any group.",
+          "item_type": "location",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
+          "map_coords": "Capri, northwest bank of Tortoise Lake (Mariana County)",
+          "coords_x": 0,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000006",
+          "title": "Circles of Hell: the bonfire house in Port Gellhorn",
+          "description": "Starts at an open garage glowing red in northern Port Gellhorn, between 10 PM and 4 AM, after Chapter 1. Two metalheads, Beelzebub and Dave, take you to a campsite with a bonfire; holding the stare button on the fire sends you to Hell, where you fight Satan, called the Pretender. Reward: permanent max health, a top, tattoos and the Hellspawn Comshot 12 shotgun. Beebom does not mention woods or a drawn pentagram, so those details from the theory do not match this guide.",
+          "item_type": "location",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://beebom.com/gta-6-defeat-satan-circles-of-hell-side-mission/",
+          "map_coords": "Port Gellhorn, north of the Kolt & Associate robbery opportunity",
+          "coords_x": 380,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000007",
+          "title": "The abandoned hotel full of symbols",
+          "description": "The theory says the group uses abandoned properties for rituals and paints its symbols across rooms, storefronts and posters. We found no guide describing a symbol-covered abandoned hotel. The closest hotel secret we saw in search results is a Silent Hill-style easter egg at the Marbelle Hotel, which is a different thing. Needs a location and screenshots from a player.",
+          "item_type": "location",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 760,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000008",
+          "title": "Is the IAA bunker the same group?",
+          "description": "The theory ties the hypnosis bunker (red room, checkered floor, hypnotic TV) to the same organization. The existing Capri case found no source linking the warehouse to the IAA chain, so this stays a theory. See the case \"Capri's Occult Warehouse & The Friends of Freedom / IAA Bunker\".",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": "North Mariana County (IAA black site, per the Capri case)",
+          "coords_x": 1140,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000009",
+          "title": "Intro animation: pentagram, serpent garden, twin pillars",
+          "description": "The theory says the opening animation flashes a pentagram, a five-point star, a garden with a serpent and twin pillars with a faint symbol. The hub could not confirm any of this from a written source. This is the most checkable claim on the board: pause the intro and post frames.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 0,
+          "coords_y": 440,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000010",
+          "title": "Names: Lucia as light, Jason as healer",
+          "description": "Lucia comes from the Latin word for light, and Jason is usually glossed as healer from Greek. The theory then casts Lucia as Sophia (hidden wisdom) and Jason as Prometheus (fire-bringer), reading the story as darkness to light. The name meanings are plain etymology; the myth mapping is interpretation, and Rockstar has not commented.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 380,
+          "coords_y": 440,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000011",
+          "title": "Endings: more than one leaves both alive",
+          "description": "The theory says only one ending is happy and that it rewards a balanced player. PowerPyx lists 12 endings. Both characters live in Rich Professional, Both Professional and Broken Up Professionals, and the bridge and penthouse paths split at Chapter 5, \"Protective Custody.\" The labels Psycho and Professional match a play-style profile, which the Balance System case covers.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.powerpyx.com/gta-6-all-endings/",
+          "map_coords": null,
+          "coords_x": 760,
+          "coords_y": 440,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060100000012",
+          "title": "Balance as enlightenment",
+          "description": "The theory reads the Professional versus Psycho profile as a Gnostic balance test. The mechanic is real (see the Balance System case); the spiritual reading is interpretation. Rockstar has described the balance system only in development terms.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": null,
+          "coords_x": 1140,
+          "coords_y": 440,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-20T16:20:40.52477+00:00"
+        }
+      ],
+      "strings": [
+        {
+          "id": "00000000-0000-4000-8000-060200000001",
+          "from_item_id": "00000000-0000-4000-8000-060100000001",
+          "to_item_id": "00000000-0000-4000-8000-060100000002",
+          "label": "rests on"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000002",
+          "from_item_id": "00000000-0000-4000-8000-060100000002",
+          "to_item_id": "00000000-0000-4000-8000-060100000003",
+          "label": "hinted at"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000003",
+          "from_item_id": "00000000-0000-4000-8000-060100000003",
+          "to_item_id": "00000000-0000-4000-8000-060100000004",
+          "label": "flag claim"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000004",
+          "from_item_id": "00000000-0000-4000-8000-060100000003",
+          "to_item_id": "00000000-0000-4000-8000-060100000005",
+          "label": "before the rituals?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000005",
+          "from_item_id": "00000000-0000-4000-8000-060100000005",
+          "to_item_id": "00000000-0000-4000-8000-060100000006",
+          "label": "second ritual"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000006",
+          "from_item_id": "00000000-0000-4000-8000-060100000006",
+          "to_item_id": "00000000-0000-4000-8000-060100000007",
+          "label": "same group?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000007",
+          "from_item_id": "00000000-0000-4000-8000-060100000005",
+          "to_item_id": "00000000-0000-4000-8000-060100000008",
+          "label": "same group?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000008",
+          "from_item_id": "00000000-0000-4000-8000-060100000001",
+          "to_item_id": "00000000-0000-4000-8000-060100000009",
+          "label": "proof claim"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000009",
+          "from_item_id": "00000000-0000-4000-8000-060100000001",
+          "to_item_id": "00000000-0000-4000-8000-060100000010",
+          "label": "name claim"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000010",
+          "from_item_id": "00000000-0000-4000-8000-060100000010",
+          "to_item_id": "00000000-0000-4000-8000-060100000012",
+          "label": "theme claim"
+        },
+        {
+          "id": "00000000-0000-4000-8000-060200000011",
+          "from_item_id": "00000000-0000-4000-8000-060100000011",
+          "to_item_id": "00000000-0000-4000-8000-060100000012",
+          "label": "tests the claim"
+        }
+      ]
+    },
+    {
+      "slug": "gallo-hard-drive-cal-hampton-post-credits",
+      "title": "The Gallo Hard Drive & Cal Hampton's Post-Credits Scene",
+      "region": "Vice City",
+      "status": "open",
+      "spoiler_level": "ending",
+      "summary": "Jason and Lucia steal a drive from shipping magnate Giorgio Gallo, and after the credits Cal Hampton finally opens a pile of files. The scene cuts to black before anyone sees a single pixel. Rockstar has explained nothing, so this board tracks what the sources actually saw and what they are guessing.",
+      "agent_verdict": "Both the drive and the Cal scene are real and widely documented. What is on the files is not: only a clip of Senator Camila Fuentes with an unidentified man is ever shown. Outlets disagree on whether the scene is a true post-credits scene or plays in every ending, and the president theory and the DLC theory are fan speculation. Rockstar has announced no story DLC. Case stays open. See also the case \"The Collector: Who Picks Up the Drive After the Bench?\" for the drive-passing and sequel theories.",
+      "created_at": "2026-12-18T09:17:49.37815+00:00",
+      "updated_at": "2026-12-20T16:20:40.52477+00:00",
+      "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#gallo-hard-drive-cal-hampton-post-credits",
+      "clues": [
+        {
+          "id": "00000000-0000-4000-8000-010100000001",
+          "title": "The Gallo drive",
+          "description": "Giorgio Gallo is a Vice City shipping magnate and CEO of Bilgeco. His drive carries military-grade encryption and is the reason Jason and Lucia are on the run. Karim traces it to Gallo. Gallo reportedly bragged that his drives could start World War 3.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://gamerant.com/gta-6-ending-cal-whats-on-hard-drive/",
+          "map_coords": "Vice City",
+          "coords_x": 0,
+          "coords_y": 0,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010100000002",
+          "title": "Gallo's penthouse",
+          "description": "In the final mission Jason and Lucia take the only copy from Gallo's penthouse. Sources place Gallo in Vice City but none pins the penthouse to a district.",
+          "item_type": "location",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
+          "map_coords": "Vice City (district not confirmed)",
+          "coords_x": 380,
+          "coords_y": -40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010100000003",
+          "title": "The Fuentes clip",
+          "description": "The only drive content ever shown is at least one video of Leonida Senator Camila Fuentes with an unidentified man. SVG describes cocaine use and an older man in a suit, and says the material was meant to blackmail Fuentes into protecting Gallo's drug operation. Only one outlet gives those details.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
+          "map_coords": null,
+          "coords_x": 380,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010100000004",
+          "title": "Cal Hampton opens the files",
+          "description": "Cal Hampton, voiced by Bobby Moynihan, gets a pop-up, starts a download of thousands of files, falls asleep, wakes up, opens them and looks stunned. Cut to black. The screen is never shown. Outlets differ on whether the files are a copy of Gallo's drive or something sent separately.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
+          "map_coords": "Cal's place, the Keys (per GTAbase)",
+          "coords_x": 760,
+          "coords_y": 100,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010100000005",
+          "title": "The older man is a U.S. president",
+          "description": "SVG floats the idea that the older man is a president, with two men entering as bodyguards. The game names no president, and Game Rant says his identity is never stated. Pure speculation.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
+          "map_coords": null,
+          "coords_x": 760,
+          "coords_y": 320,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010100000006",
+          "title": "The scene sets up story DLC",
+          "description": "Player.One ties the scene to reported expansion talk and tells readers to take it with a grain of salt. Insider Gaming says the DLC idea comes from fans, not Rockstar. No story DLC has been announced.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.player.one/gta-6-post-credits-scene-teases-mystery-that-could-lead-dlc-164719",
+          "map_coords": null,
+          "coords_x": 1140,
+          "coords_y": 40,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010100000007",
+          "title": "Does the scene play in every ending?",
+          "description": "Sources conflict. Insider Gaming says Cal opens the drive in a closing cinematic regardless of ending. SVG frames it as happening in the good endings. Unresolved until someone tests it across endings.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://insider-gaming.com/will-gta-6-get-story-dlc/",
+          "map_coords": null,
+          "coords_x": 1140,
+          "coords_y": 260,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        }
+      ],
+      "strings": [
+        {
+          "id": "00000000-0000-4000-8000-010200000001",
+          "from_item_id": "00000000-0000-4000-8000-010100000001",
+          "to_item_id": "00000000-0000-4000-8000-010100000002",
+          "label": "taken from"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010200000002",
+          "from_item_id": "00000000-0000-4000-8000-010100000001",
+          "to_item_id": "00000000-0000-4000-8000-010100000003",
+          "label": "contains"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010200000003",
+          "from_item_id": "00000000-0000-4000-8000-010100000003",
+          "to_item_id": "00000000-0000-4000-8000-010100000004",
+          "label": "files reach Cal"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010200000004",
+          "from_item_id": "00000000-0000-4000-8000-010100000003",
+          "to_item_id": "00000000-0000-4000-8000-010100000005",
+          "label": "who is he?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010200000005",
+          "from_item_id": "00000000-0000-4000-8000-010100000004",
+          "to_item_id": "00000000-0000-4000-8000-010100000006",
+          "label": "sets up?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-010200000006",
+          "from_item_id": "00000000-0000-4000-8000-010100000004",
+          "to_item_id": "00000000-0000-4000-8000-010100000007",
+          "label": "which endings?"
         }
       ]
     },
@@ -354,340 +1066,6 @@
       ]
     },
     {
-      "slug": "gallo-hard-drive-cal-hampton-post-credits",
-      "title": "The Gallo Hard Drive & Cal Hampton's Post-Credits Scene",
-      "region": "Vice City",
-      "status": "open",
-      "spoiler_level": "ending",
-      "summary": "Jason and Lucia steal a drive from shipping magnate Giorgio Gallo, and after the credits Cal Hampton finally opens a pile of files. The scene cuts to black before anyone sees a single pixel. Rockstar has explained nothing, so this board tracks what the sources actually saw and what they are guessing.",
-      "agent_verdict": "Both the drive and the Cal scene are real and widely documented. What is on the files is not: only a clip of Senator Camila Fuentes with an unidentified man is ever shown. Outlets disagree on whether the scene is a true post-credits scene or plays in every ending, and the president theory and the DLC theory are fan speculation. Rockstar has announced no story DLC. Case stays open.",
-      "created_at": "2026-12-18T09:17:49.37815+00:00",
-      "updated_at": "2026-12-18T09:17:49.37815+00:00",
-      "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#gallo-hard-drive-cal-hampton-post-credits",
-      "clues": [
-        {
-          "id": "00000000-0000-4000-8000-010100000001",
-          "title": "The Gallo drive",
-          "description": "Giorgio Gallo is a Vice City shipping magnate and CEO of Bilgeco. His drive carries military-grade encryption and is the reason Jason and Lucia are on the run. Karim traces it to Gallo. Gallo reportedly bragged that his drives could start World War 3.",
-          "item_type": "note",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://gamerant.com/gta-6-ending-cal-whats-on-hard-drive/",
-          "map_coords": "Vice City",
-          "coords_x": 0,
-          "coords_y": 0,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010100000002",
-          "title": "Gallo's penthouse",
-          "description": "In the final mission Jason and Lucia take the only copy from Gallo's penthouse. Sources place Gallo in Vice City but none pins the penthouse to a district.",
-          "item_type": "location",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
-          "map_coords": "Vice City (district not confirmed)",
-          "coords_x": 380,
-          "coords_y": -40,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010100000003",
-          "title": "The Fuentes clip",
-          "description": "The only drive content ever shown is at least one video of Leonida Senator Camila Fuentes with an unidentified man. SVG describes cocaine use and an older man in a suit, and says the material was meant to blackmail Fuentes into protecting Gallo's drug operation. Only one outlet gives those details.",
-          "item_type": "note",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
-          "map_coords": null,
-          "coords_x": 380,
-          "coords_y": 200,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010100000004",
-          "title": "Cal Hampton opens the files",
-          "description": "Cal Hampton, voiced by Bobby Moynihan, gets a pop-up, starts a download of thousands of files, falls asleep, wakes up, opens them and looks stunned. Cut to black. The screen is never shown. Outlets differ on whether the files are a copy of Gallo's drive or something sent separately.",
-          "item_type": "note",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
-          "map_coords": "Cal's place, the Keys (per GTAbase)",
-          "coords_x": 760,
-          "coords_y": 100,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010100000005",
-          "title": "The older man is a U.S. president",
-          "description": "SVG floats the idea that the older man is a president, with two men entering as bodyguards. The game names no president, and Game Rant says his identity is never stated. Pure speculation.",
-          "item_type": "note",
-          "verification_tag": "THEORY",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://www.svg.com/2344221/gta-6-post-credits-scene-explained/",
-          "map_coords": null,
-          "coords_x": 760,
-          "coords_y": 320,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010100000006",
-          "title": "The scene sets up story DLC",
-          "description": "Player.One ties the scene to reported expansion talk and tells readers to take it with a grain of salt. Insider Gaming says the DLC idea comes from fans, not Rockstar. No story DLC has been announced.",
-          "item_type": "note",
-          "verification_tag": "THEORY",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://www.player.one/gta-6-post-credits-scene-teases-mystery-that-could-lead-dlc-164719",
-          "map_coords": null,
-          "coords_x": 1140,
-          "coords_y": 40,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010100000007",
-          "title": "Does the scene play in every ending?",
-          "description": "Sources conflict. Insider Gaming says Cal opens the drive in a closing cinematic regardless of ending. SVG frames it as happening in the good endings. Unresolved until someone tests it across endings.",
-          "item_type": "note",
-          "verification_tag": "THEORY",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://insider-gaming.com/will-gta-6-get-story-dlc/",
-          "map_coords": null,
-          "coords_x": 1140,
-          "coords_y": 260,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        }
-      ],
-      "strings": [
-        {
-          "id": "00000000-0000-4000-8000-010200000001",
-          "from_item_id": "00000000-0000-4000-8000-010100000001",
-          "to_item_id": "00000000-0000-4000-8000-010100000002",
-          "label": "taken from"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010200000002",
-          "from_item_id": "00000000-0000-4000-8000-010100000001",
-          "to_item_id": "00000000-0000-4000-8000-010100000003",
-          "label": "contains"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010200000003",
-          "from_item_id": "00000000-0000-4000-8000-010100000003",
-          "to_item_id": "00000000-0000-4000-8000-010100000004",
-          "label": "files reach Cal"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010200000004",
-          "from_item_id": "00000000-0000-4000-8000-010100000003",
-          "to_item_id": "00000000-0000-4000-8000-010100000005",
-          "label": "who is he?"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010200000005",
-          "from_item_id": "00000000-0000-4000-8000-010100000004",
-          "to_item_id": "00000000-0000-4000-8000-010100000006",
-          "label": "sets up?"
-        },
-        {
-          "id": "00000000-0000-4000-8000-010200000006",
-          "from_item_id": "00000000-0000-4000-8000-010100000004",
-          "to_item_id": "00000000-0000-4000-8000-010100000007",
-          "label": "which endings?"
-        }
-      ]
-    },
-    {
-      "slug": "four-horses-monument-dalton-island-door",
-      "title": "The Four Horses Monument & Dalton Island's Locked Bronze Door",
-      "region": "Statewide",
-      "status": "open",
-      "spoiler_level": "none",
-      "summary": "Four horse statues, four digits, one hidden ritual room, and a door under Dalton Island that nobody has opened. The monument and its code are solved. The door is not.",
-      "agent_verdict": "Correction to the case title: the monument stands in Manifest Canyon, Kelly County, not on Dalton Island. The bronze piece on Dalton Island, called Big Entrance, is a lattice sphere in a sunken pit, not a door. The door that has never been opened is a locked door in the tunnels under the island, and no source calls it bronze. The code 7304 is solved and opens a ritual cabin on Lake Tallaloko. Still open: the tunnel door, a door-shaped concrete slab near Big Entrance, and what the symbols mean.",
-      "created_at": "2026-12-18T09:17:49.37815+00:00",
-      "updated_at": "2026-12-18T09:17:49.37815+00:00",
-      "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#four-horses-monument-dalton-island-door",
-      "clues": [
-        {
-          "id": "00000000-0000-4000-8000-020100000001",
-          "title": "Monument of Leonidan Supremacy",
-          "description": "The Horse Monument stands in western Manifest Canyon, Kelly County, in a roadside parking area on the west side of SR-73, north of Port Gellhorn. Four horse statues in gold, bronze, black and green circle a central pillar and globe. An inscription dates it to 1982. It is a free-roam spot with no mission gate. Players report a thunderstorm and a lingering flame there that nobody has explained.",
-          "item_type": "location",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://conquestcapped.com/guides/gta-6/horse-monument/",
-          "map_coords": "Manifest Canyon, Kelly County, SR-73",
-          "coords_x": 0,
-          "coords_y": 0,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020100000002",
-          "title": "Four horses, four digits: 7304",
-          "description": "Each horse gives one digit. Gold is the Blanco Memorial on Salton Memorial Island (7). Bronze is Big Entrance on Dalton Island (3). Black is the bell at the Tallaloko Amphitheater (0). Green is the monument itself (4). Guides disagree on small spellings, so check your own game.",
-          "item_type": "note",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/",
-          "map_coords": null,
-          "coords_x": 380,
-          "coords_y": -60,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020100000003",
-          "title": "The symbol table emails",
-          "description": "The symbol-to-number table sits in an email from Marcus Fielding on a computer in the back office of Poppers Convenience in Watson Bay. A second email from Zanda Burg is in an underwater BURG facility. Reportedly you need Chapter 2 done and must photograph the emails with the in-game phone.",
-          "item_type": "note",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/",
-          "map_coords": "Watson Bay",
-          "coords_x": 380,
-          "coords_y": 200,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020100000004",
-          "title": "Evergreen Cabin ritual room",
-          "description": "The code 7304 opens an upstairs keypad door in a cabin on the western shore of Lake Tallaloko. Inside: a summoning circle and candles, a projector slideshow, the permanent Tallaloko Knife and a lockbox. Reported lockbox value ranges from tens of thousands to about $67,000 depending on the guide.",
-          "item_type": "location",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/",
-          "map_coords": "Lake Tallaloko, west shore",
-          "coords_x": 760,
-          "coords_y": -60,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020100000005",
-          "title": "Big Entrance, Dalton Island",
-          "description": "A WAiNK curiosity on gated Dalton Island, south of Ocean Beach in Catalan Bay. Per Conquest Capped it is a bronze lattice sphere in a sunken pit in the central sculpture park, not a door. Scan the plaque at its base for the bronze horse digit.",
-          "item_type": "location",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://conquestcapped.com/guides/gta-6/islands-hidden-places/",
-          "map_coords": "Dalton Island, Catalan Bay",
-          "coords_x": 380,
-          "coords_y": 420,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020100000006",
-          "title": "Dalton Island's locked tunnel door",
-          "description": "Tunnels under Dalton Island carry the same symbols as the monument and lead to a locked door and a room with ceiling lights laid out like a constellation. Conquest Capped says the door has never been opened and no trigger has been found. GamesFuze lists how to open it as unknown. A door-shaped concrete slab near Big Entrance is also reported unopened.",
-          "item_type": "location",
-          "verification_tag": "CONFIRMED IN-GAME",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://conquestcapped.com/guides/gta-6/horse-monument/",
-          "map_coords": "Dalton Island, tunnels",
-          "coords_x": 760,
-          "coords_y": 420,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020100000007",
-          "title": "Mars doomsday, secret society, Online tie-in",
-          "description": "Conquest Capped labels these ideas unconfirmed community speculation. The monument inscription (wildlife, corruption, humanity and yeyo, plus the word Leonidafication) feeds all of them. No Rockstar statement exists.",
-          "item_type": "note",
-          "verification_tag": "THEORY",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://conquestcapped.com/guides/gta-6/horse-monument/",
-          "map_coords": null,
-          "coords_x": 760,
-          "coords_y": 200,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-18T09:17:49.37815+00:00"
-        }
-      ],
-      "strings": [
-        {
-          "id": "00000000-0000-4000-8000-020200000001",
-          "from_item_id": "00000000-0000-4000-8000-020100000001",
-          "to_item_id": "00000000-0000-4000-8000-020100000002",
-          "label": "four statues = four digits"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020200000002",
-          "from_item_id": "00000000-0000-4000-8000-020100000002",
-          "to_item_id": "00000000-0000-4000-8000-020100000003",
-          "label": "symbols decoded by"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020200000003",
-          "from_item_id": "00000000-0000-4000-8000-020100000002",
-          "to_item_id": "00000000-0000-4000-8000-020100000005",
-          "label": "bronze horse"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020200000004",
-          "from_item_id": "00000000-0000-4000-8000-020100000002",
-          "to_item_id": "00000000-0000-4000-8000-020100000004",
-          "label": "opens"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020200000005",
-          "from_item_id": "00000000-0000-4000-8000-020100000005",
-          "to_item_id": "00000000-0000-4000-8000-020100000006",
-          "label": "same symbols"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020200000006",
-          "from_item_id": "00000000-0000-4000-8000-020100000001",
-          "to_item_id": "00000000-0000-4000-8000-020100000007",
-          "label": "inscription"
-        },
-        {
-          "id": "00000000-0000-4000-8000-020200000007",
-          "from_item_id": "00000000-0000-4000-8000-020100000006",
-          "to_item_id": "00000000-0000-4000-8000-020100000007",
-          "label": "purpose unknown"
-        }
-      ]
-    },
-    {
       "slug": "mount-kalaga-secret-fireworks",
       "title": "Mount Kalaga Secret Fireworks & Unsolved Trigger",
       "region": "Mount Kalaga",
@@ -740,7 +1118,7 @@
           "source_type": "agent",
           "author_name": "Hub Analyst Desk",
           "source_url": "https://heistnotes.net/locations/mount-kalaga-flag-fireworks/",
-          "map_coords": null,
+          "map_coords": "Summit of Mount Kalaga",
           "coords_x": 760,
           "coords_y": 0,
           "upvotes_count": 0,
@@ -826,6 +1204,176 @@
           "from_item_id": "00000000-0000-4000-8000-030100000003",
           "to_item_id": "00000000-0000-4000-8000-030100000006",
           "label": "same mountain"
+        }
+      ]
+    },
+    {
+      "slug": "four-horses-monument-dalton-island-door",
+      "title": "The Four Horses Monument & Dalton Island's Locked Bronze Door",
+      "region": "Statewide",
+      "status": "open",
+      "spoiler_level": "none",
+      "summary": "Four horse statues, four digits, one hidden ritual room, and a door under Dalton Island that nobody has opened. The monument and its code are solved. The door is not.",
+      "agent_verdict": "Correction to the case title: the monument stands in Manifest Canyon, Kelly County, not on Dalton Island. The bronze piece on Dalton Island, called Big Entrance, is a lattice sphere in a sunken pit, not a door. The door that has never been opened is a locked door in the tunnels under the island, and no source calls it bronze. The code 7304 is solved and opens a ritual cabin on Lake Tallaloko. Still open: the tunnel door, a door-shaped concrete slab near Big Entrance, and what the symbols mean.",
+      "created_at": "2026-12-18T09:17:49.37815+00:00",
+      "updated_at": "2026-12-18T09:17:49.37815+00:00",
+      "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#four-horses-monument-dalton-island-door",
+      "clues": [
+        {
+          "id": "00000000-0000-4000-8000-020100000001",
+          "title": "Monument of Leonidan Supremacy",
+          "description": "The Horse Monument stands in western Manifest Canyon, Kelly County, in a roadside parking area on the west side of SR-73, north of Port Gellhorn. Four horse statues in gold, bronze, black and green circle a central pillar and globe. An inscription dates it to 1982. It is a free-roam spot with no mission gate. Players report a thunderstorm and a lingering flame there that nobody has explained.",
+          "item_type": "location",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://conquestcapped.com/guides/gta-6/horse-monument/",
+          "map_coords": "Manifest Canyon, Kelly County, SR-73",
+          "coords_x": 0,
+          "coords_y": 0,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020100000003",
+          "title": "The symbol table emails",
+          "description": "The symbol-to-number table sits in an email from Marcus Fielding on a computer in the back office of Poppers Convenience in Watson Bay. A second email from Zanda Burg is in an underwater BURG facility. Reportedly you need Chapter 2 done and must photograph the emails with the in-game phone.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/",
+          "map_coords": "Watson Bay",
+          "coords_x": 380,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020100000004",
+          "title": "Evergreen Cabin ritual room",
+          "description": "The code 7304 opens an upstairs keypad door in a cabin on the western shore of Lake Tallaloko. Inside: a summoning circle and candles, a projector slideshow, the permanent Tallaloko Knife and a lockbox. Reported lockbox value ranges from tens of thousands to about $67,000 depending on the guide.",
+          "item_type": "location",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/",
+          "map_coords": "Lake Tallaloko, west shore",
+          "coords_x": 760,
+          "coords_y": -60,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020100000005",
+          "title": "Big Entrance, Dalton Island",
+          "description": "A WAiNK curiosity on gated Dalton Island, south of Ocean Beach in Catalan Bay. Per Conquest Capped it is a bronze lattice sphere in a sunken pit in the central sculpture park, not a door. Scan the plaque at its base for the bronze horse digit.",
+          "item_type": "location",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://conquestcapped.com/guides/gta-6/islands-hidden-places/",
+          "map_coords": "Dalton Island, Catalan Bay",
+          "coords_x": 380,
+          "coords_y": 420,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020100000006",
+          "title": "Dalton Island's locked tunnel door",
+          "description": "Tunnels under Dalton Island carry the same symbols as the monument and lead to a locked door and a room with ceiling lights laid out like a constellation. Conquest Capped says the door has never been opened and no trigger has been found. GamesFuze lists how to open it as unknown. A door-shaped concrete slab near Big Entrance is also reported unopened.",
+          "item_type": "location",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://conquestcapped.com/guides/gta-6/horse-monument/",
+          "map_coords": "Dalton Island, tunnels",
+          "coords_x": 760,
+          "coords_y": 420,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020100000007",
+          "title": "Mars doomsday, secret society, Online tie-in",
+          "description": "Conquest Capped labels these ideas unconfirmed community speculation. The monument inscription (wildlife, corruption, humanity and yeyo, plus the word Leonidafication) feeds all of them. No Rockstar statement exists.",
+          "item_type": "note",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://conquestcapped.com/guides/gta-6/horse-monument/",
+          "map_coords": null,
+          "coords_x": 760,
+          "coords_y": 200,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020100000002",
+          "title": "Four horses, four digits: 7304",
+          "description": "Each horse gives one digit. Gold is the Blanco Memorial on Salton Memorial Island (7). Bronze is Big Entrance on Dalton Island (3). Black is the bell at the Tallaloko Amphitheater (0). Green is the monument itself (4). Guides disagree on small spellings, so check your own game.",
+          "item_type": "note",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://games.gg/grand-theft-auto-vi/guides/four-horses-monument-puzzle-solution-rewards-grand-theft-auto-6/",
+          "map_coords": "Manifest Canyon, Kelly County",
+          "coords_x": 380,
+          "coords_y": -60,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-18T09:17:49.37815+00:00"
+        }
+      ],
+      "strings": [
+        {
+          "id": "00000000-0000-4000-8000-020200000001",
+          "from_item_id": "00000000-0000-4000-8000-020100000001",
+          "to_item_id": "00000000-0000-4000-8000-020100000002",
+          "label": "four statues = four digits"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020200000002",
+          "from_item_id": "00000000-0000-4000-8000-020100000002",
+          "to_item_id": "00000000-0000-4000-8000-020100000003",
+          "label": "symbols decoded by"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020200000003",
+          "from_item_id": "00000000-0000-4000-8000-020100000002",
+          "to_item_id": "00000000-0000-4000-8000-020100000005",
+          "label": "bronze horse"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020200000004",
+          "from_item_id": "00000000-0000-4000-8000-020100000002",
+          "to_item_id": "00000000-0000-4000-8000-020100000004",
+          "label": "opens"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020200000005",
+          "from_item_id": "00000000-0000-4000-8000-020100000005",
+          "to_item_id": "00000000-0000-4000-8000-020100000006",
+          "label": "same symbols"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020200000006",
+          "from_item_id": "00000000-0000-4000-8000-020100000001",
+          "to_item_id": "00000000-0000-4000-8000-020100000007",
+          "label": "inscription"
+        },
+        {
+          "id": "00000000-0000-4000-8000-020200000007",
+          "from_item_id": "00000000-0000-4000-8000-020100000006",
+          "to_item_id": "00000000-0000-4000-8000-020100000007",
+          "label": "purpose unknown"
         }
       ]
     }

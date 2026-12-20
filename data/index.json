@@ -1,7 +1,7 @@
 {
   "name": "Vice City Hub",
   "version": "12.0.0",
-  "generated_at": "2026-12-20T11:30:58.766Z",
+  "generated_at": "2026-12-20T16:21:12.225Z",
   "note": "Static snapshots refreshed on every deploy (~6h). For real-time data and purchases use the live Agent API.",
   "feeds": {
     "news": {
@@ -16,7 +16,7 @@
     },
     "investigations": {
       "url": "https://vicecityhub.github.io/vicecityhub/data/investigations.json",
-      "count": 5,
+      "count": 7,
       "live": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations"
     },
     "rp_servers": {
