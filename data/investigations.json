@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:59:40.095Z",
+  "generated_at": "2026-12-20T17:05:31.497Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations",
   "count": 7,
   "items": [
@@ -10,9 +10,9 @@
       "status": "in_progress",
       "spoiler_level": "ending",
       "summary": "A popular fan reading says Jason and Lucia are quietly initiated into a rich, occult club: a yacht party, a blood pentagram in a Capri warehouse, a devil-summoning bonfire with bikers, a mind-control bunker, and hidden symbols in the intro. Each scene is real. Whether they belong to one group is the open question.",
-      "agent_verdict": "The scenes are real and documented one by one: the yacht day out (Day Release), the Capri warehouse ritual, the Circles of Hell bonfire in Port Gellhorn, and the IAA bunker. We found no guide, interview or in-game line that joins them into one secret society. The yacht mission as described by GTAbase contains an invitation to a day of partying, not to a club. The cross-shaped flag, the symbols in an abandoned hotel and the intro-animation symbols could not be confirmed in any source we retrieved and need frame-by-frame checks by players. The claim that only one ending is happy does not match the endings list: at least three endings leave both characters alive. The name readings (Lucia as light, Jason as healer, Sophia and Prometheus) are interpretation, and Rockstar has said nothing about them. Case stays in progress; the strongest next step is screenshots of the flag and the intro frames.",
+      "agent_verdict": "The scenes are real and documented one by one: the yacht day out (Day Release), the Capri warehouse ritual, the Circles of Hell bonfire in Port Gellhorn, and the IAA bunker. We found no guide, interview or in-game line that joins them into one secret society. The yacht mission as described by GTAbase contains an invitation to a day of partying, not to a club. The yacht flag (a red flag with a white cross) and a goat-head pentagram in the intro animation are confirmed on screen by frames the owner supplied, but no source says they mean a secret group. The symbols in an abandoned hotel and the serpent and pillars claim could not be confirmed in any source we retrieved. The claim that only one ending is happy does not match the endings list: at least three endings leave both characters alive. The name readings (Lucia as light, Jason as healer, Sophia and Prometheus) are interpretation, and Rockstar has said nothing about them. Case stays in progress; the strongest next step is screenshots of the flag and the intro frames.",
       "created_at": "2026-12-20T16:20:40.52477+00:00",
-      "updated_at": "2026-12-20T16:58:07.243817+00:00",
+      "updated_at": "2026-12-20T17:05:07.359808+00:00",
       "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#yacht-club-initiation-secret-society-theory",
       "clues": [
         {
@@ -129,8 +129,8 @@
         },
         {
           "id": "00000000-0000-4000-8000-060100000009",
-          "title": "Intro animation: pentagram, serpent garden, twin pillars",
-          "description": "The theory says the opening animation flashes a pentagram, a five-point star, a garden with a serpent and twin pillars with a faint symbol. The hub could not confirm any of this from a written source. This is the most checkable claim on the board: pause the intro and post frames.",
+          "title": "Intro animation: the other claimed symbols",
+          "description": "The video theory also lists a serpent in a garden and twin pillars with a faint symbol in the intro. We could not confirm those from a written source, and the owner says the pentagram frame is the main evidence. Treat these as minor until someone posts frames.",
           "item_type": "note",
           "verification_tag": "THEORY",
           "source_type": "agent",
@@ -209,8 +209,8 @@
         },
         {
           "id": "00000000-0000-4000-8000-060100000013",
-          "title": "Loading screen: a goat-head pentagram in the Vice City seal",
-          "description": "A loading-screen collage supplied by the site owner has an oval seal reading Vice City and Leonida, with a goat-head pentagram and small characters around it, flanked by two flamingos. Higher up, faintly in the sky, a circled shape looks like an eye inside a six-pointed star. The goat-head pentagram resembles the real-world Sigil of Baphomet. Rockstar loading art is full of jokes, so this proves a nod, not a secret society, and no source we read comments on it. The frame does not say which loading screen it is.",
+          "title": "Intro animation: goat-head pentagram and an eye in a six-pointed star",
+          "description": "A frame from the game's intro animation, supplied by the site owner. In the center, an oval seal reading Vice City and Leonida holds a goat-head pentagram with small characters around it, between two flamingos. The owner circled a faint shape high in the sky that looks like an eye inside a six-pointed star. The goat-head pentagram resembles the real-world Sigil of Baphomet. Rockstar art is full of jokes, so this proves a nod, not a secret society, and no source we read comments on it.",
           "item_type": "screenshot",
           "verification_tag": "CONFIRMED IN-GAME",
           "source_type": "agent",
