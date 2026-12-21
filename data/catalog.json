@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:42:35.275Z",
+  "generated_at": "2026-12-21T14:01:41.580Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/catalog",
   "count": 53,
   "items": [
@@ -485,7 +485,7 @@
           "size": "L",
           "color": "White Heather",
           "price_usd": 52,
-          "availability": "in_stock"
+          "availability": "out_of_stock"
         },
         {
           "sku": "merchv:5383033882",
@@ -493,7 +493,7 @@
           "size": "XL",
           "color": "White Heather",
           "price_usd": 52,
-          "availability": "in_stock"
+          "availability": "out_of_stock"
         },
         {
           "sku": "merchv:5383033883",

@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2026-12-21T03:42:35.275Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2026-12-21T14:01:41.580Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
@@ -213,8 +213,8 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - `merchv:5383033878` 3XL / Athletic Heather — $56.50 — in_stock
 - `merchv:5383033879` S / White Heather — $52.00 — in_stock
 - `merchv:5383033880` M / White Heather — $52.00 — in_stock
-- `merchv:5383033881` L / White Heather — $52.00 — in_stock
-- `merchv:5383033882` XL / White Heather — $52.00 — in_stock
+- `merchv:5383033881` L / White Heather — $52.00 — out_of_stock
+- `merchv:5383033882` XL / White Heather — $52.00 — out_of_stock
 - `merchv:5383033883` 2XL / White Heather — $54.00 — in_stock
 - `merchv:5383033884` 3XL / White Heather — $56.50 — in_stock
 - `merchv:5383033885` S / White — $52.00 — in_stock
@@ -470,7 +470,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **UNITY RP V2 #1** [ONLINE] — General public FiveM roleplay server (French). Features: police, EMS, gangs. — connect: https://cfx.re/join/q8538p
 - **CIDADE GRANDE** [ONLINE] — General public FiveM roleplay server (Portuguese). Built on vRP. Features: racing, in-game voice. — connect: https://cfx.re/join/vre5mr
 - **Grave RP** [ONLINE] — General public FiveM roleplay server (Arabic). Built on ESX. Features: police, gangs, heists, in-game voice. — connect: https://cfx.re/join/rmm5kg7
-- **Apollo Networks** [OFFLINE] — General public FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/ddvr9j
+- **Apollo Networks** [ONLINE] — General public FiveM roleplay server. Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/ddvr9j
 - **REDSIDE RP V5** [ONLINE] — Serious public FiveM roleplay server (French). Features: police, EMS, gangs, mafia, economy, jobs. — connect: https://cfx.re/join/k7lrad
 - **مقاطعة العاذرية** [OFFLINE] — General public FiveM roleplay server (Arabic). Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/eqz73a
 - **OsloRP** [OFFLINE] — General allowlist FiveM roleplay server (Polish). Built on ESX. Features: police, EMS, gangs, economy, jobs, racing. — connect: https://cfx.re/join/y99l65j
