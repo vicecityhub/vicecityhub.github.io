@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2026-12-22T06:01:38.445Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2026-12-22T18:39:45.835Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
@@ -553,13 +553,25 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **The Pines Roleplay** [ONLINE] — General allowlist FiveM roleplay server. Built on Qbox. Features: police, EMS, gangs, economy, drugs, racing. — connect: https://cfx.re/join/rmmjv7p
 - **IMPERO 14** [ONLINE] — General allowlist FiveM roleplay server (Italian). Built on Qbox. Features: police, EMS, economy, businesses, drugs, racing. — connect: https://cfx.re/join/3vk49z
 
-## Latest news (9)
+## Latest news (12)
 
-### Tank in the Garage: Players Register a Tank to Their Name With a Tire-Stack Trick
-- Category: Community · Stars: 4/5 · Published: 2026-12-20T02:48:07.32016+00:00
-- Page: https://vicecityhub.github.io/vicecityhub/n/4447-tank-in-the-garage-players-register-a-tank-to-their-name-with-a-tire-s/ · Source: https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124
+### Rockstar x Sideshow: Official GTA 6 Collectible Figures Are Coming
+- Category: Official · Stars: 4/5 · Published: 2026-12-22T15:04:21.605833+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4449-rockstar-x-sideshow-official-gta-6-collectible-figures-are-coming/ · Source: https://vgtimes.com/gaming-news/178346-rockstar-teams-up-with-sideshow-collectibles-for-official-gta-6-figures.html
 
-A clip posted on X on December 16 shows a GTA 6 player keeping a tank like any other personal vehicle. Normally garages reject tracked vehicles, so a tank is only good for a temporary joyride. The trick happens during the Chapter 2 mission "Take A Vehicle to Moses": the player uses an SUV to shove a pile of tires under the garage door, propping it open so the shutter does not reject the tank. Moses then registers it, and the tank can be summoned and customized like any other ride. You first need to get the tank through the conspiracy-themed side quests at President Russo's Bunkers, and lining everything up still takes some threading. Rockstar has not commented or patched it yet, but earlier tricks were patched quickly, so expect a fix. Reported by Kotaku, credit to the clip author Themalickwrld.
+Sideshow Collectibles and Rockstar Games have officially announced a partnership to produce GTA 6 collectible figures, reported on December 20. The figures are expected to be 1:6 scale, roughly 12 inches tall, with interchangeable accessories and tailored real-fabric outfits, though no prototypes or character lineup have been shown. Jason and Lucia are the obvious bets. There is no price or release date yet. Similar Sideshow limited editions usually cost between 200 and 300 dollars. Free pre-registration is already live on Sideshow's website with no obligation to buy, and Sideshow promises exciting new reveals in the coming weeks. Meanwhile, an unofficial 1:4 Mandy Russell figure from FableForm Studio is not affiliated with Rockstar. GTA 6 launched November 19 on PS5 and Xbox Series X/S.
+
+### Iran Bans GTA 6: Violence, Nudity and "Unconventional Relationships"
+- Category: Official · Stars: 4/5 · Published: 2026-12-22T15:04:21.605833+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4450-iran-bans-gta-6-violence-nudity-and-unconventional-relationships/ · Source: https://vgtimes.com/gaming-news/178318-iran-bans-gta-6-sales-over-violence-nudity-and-sexual-content.html
+
+Iran's gaming regulator has banned the sale and distribution of GTA 6, VGTimes reported on December 20, citing the BBC. Reza Ahmadi of the National Foundation for Computer Games named violence, nudity, sexual content, drug use and unconventional relationships as unsuitable for children. The decision came from the Committee for Determining Instances of Criminal Content, a body under US sanctions. Earlier that week a Kerman prosecutor ordered police to watch retailers selling the PS5 Ultimate Edition. Iranian tech media said a nationwide ban was not confirmed at first, and a Tehran gaming cafe manager said he had no official instructions. Many Iranians bought the game in November at around 100 dollars a copy, more than a month's minimum wage, and consoles are not officially sold there. Iraq banned the game on December 9 with fines of about 20,000 dollars per violation, and Jordan was reportedly considering the same.
+
+### Datamine Hints at GTA 6 Online: Gold Bars, Crossplay, Co-op, Sumo
+- Category: Rumors · Stars: 3/5 · Published: 2026-12-22T15:04:21.605833+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4451-datamine-hints-at-gta-6-online-gold-bars-crossplay-co-op-sumo/ · Source: https://vgtimes.com/gaming-news/178347-gta-vi-online-datamine-points-to-gold-bars-cross-play-and-co-op.html
+
+Dataminer Roro posted findings from the Xbox version files on the GamingLeaksAndRumours subreddit. Highlights: four crossplay flags including one that may limit matchmaking to friends, a premium currency working-titled Gold Bars separate from cash and Shark Cards, references to Sumo, Capture and Zones modes, twelve sequential mission config files linked to a co-op mode, and 25 Xbox Gaming Services modules for matchmaking, leaderboards and reputation. Roro retracted one claim after a file thought to be multiplayer config turned out to be vehicle tuning data. Insider Tex2 disputes the whole thing, saying references like 32 players are leftovers from Red Dead Redemption 2 files. Rockstar has not commented, and strings in code do not guarantee features will ship. Treat this as an unconfirmed rumor.
 
 ### Locked Warehouse Full of Guns Opens With a Character-Switch Glitch
 - Category: Community · Stars: 3/5 · Published: 2026-12-20T02:48:07.32016+00:00
@@ -567,11 +579,17 @@ A clip posted on X on December 16 shows a GTA 6 player keeping a tank like any o
 
 Players found a way into a normally locked weapons warehouse in GTA 6. It sits at a construction site under a railroad bridge in Bluegrass, South Vice-Dale County. Stand against the sliding gate, hold Right on the D-Pad and press R1 or RB to switch characters. Keep switching until the gate slides open, then walk in. Some players say ramming the gate with an excavator arm also works, while the forklift method is inconsistent. Inside is a back-room armory with body armor, pistols, SMGs, rifles and grenades. Stock reportedly respawns daily and the door stays open. There are no unique weapons, but the Hillinger M306 TMR is available without the 42 gold medals normally needed at the shooting ranges. Power Up Gaming reports no patch yet, so it may not last.
 
-### Fans Debate the "Lucia Theory": Does Rockstar's Story Put Her in More Danger Than Jason?
-- Category: Community · Stars: 2/5 · Published: 2026-12-20T02:46:55.991592+00:00
-- Page: https://vicecityhub.github.io/vicecityhub/n/4446-fans-debate-the-lucia-theory-does-rockstar-s-story-put-her-in-more-dan/ · Source: https://vgtimes.com/gaming-news/178119-gta-6-fans-say-lucia-gets-more-abuse-than-jason-is-there-a-pattern.html
+### Tank in the Garage: Players Register a Tank to Their Name With a Tire-Stack Trick
+- Category: Community · Stars: 4/5 · Published: 2026-12-20T02:48:07.32016+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4447-tank-in-the-garage-players-register-a-tank-to-their-name-with-a-tire-s/ · Source: https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124
 
-Some fans argue that Lucia faces more danger and violence than Jason across the story, sharing clips as support. The discussion is a community debate. VGTimes notes the clips don't prove Rockstar intended any pattern, and Rockstar hasn't commented. It's a good example of how fans are reading the finished story scene by scene.
+A clip posted on X on December 16 shows a GTA 6 player keeping a tank like any other personal vehicle. Normally garages reject tracked vehicles, so a tank is only good for a temporary joyride. The trick happens during the Chapter 2 mission "Take A Vehicle to Moses": the player uses an SUV to shove a pile of tires under the garage door, propping it open so the shutter does not reject the tank. Moses then registers it, and the tank can be summoned and customized like any other ride. You first need to get the tank through the conspiracy-themed side quests at President Russo's Bunkers, and lining everything up still takes some threading. Rockstar has not commented or patched it yet, but earlier tricks were patched quickly, so expect a fix. Reported by Kotaku, credit to the clip author Themalickwrld.
+
+### Lucia Caminos Becomes Instagram's New It-Girl - and Her Makeup Smudges if You Don't Touch It Up
+- Category: Community · Stars: 3/5 · Published: 2026-12-20T02:46:55.991592+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4445-lucia-caminos-becomes-instagram-s-new-it-girl-and-her-makeup-smudges-i/ · Source: https://vgtimes.com/gaming-news/178235-lucia-caminos-becomes-instagrams-new-it-girl-as-gta-6-fans-recreate-her-looks.html
+
+Lucia Caminos has become a social media trend. According to VGTimes, beauty and fashion accounts on Instagram copy her hair and makeup, and players stage photo-mode shoots and share outfit guides. It's community fashion, not an official Rockstar campaign. A small detail that players noticed: Lucia's makeup breaks down over time. It smudges if worn too long, and rain or swimming can wash it off, so she needs touch-ups. VGTimes reports it as a game detail, not an official Rockstar statement. The character is also winning awards: she took Best New Character at the PlayStation Blog Awards, narrowly ahead of Jason.
 
 ### Ned Luke, GTA 5's Michael, Tells Fans GTA 6's Story Will Beat GTA 5's
 - Category: Community · Stars: 3/5 · Published: 2026-12-20T02:46:55.991592+00:00
@@ -585,23 +603,23 @@ Ned Luke, the actor who played Michael in GTA 5, answered fans claiming GTA 5's 
 
 GTA 6 has no online mode yet, so players are making their own. A GameSpot roundup by Darryn Bonthuys, covered by VGTimes, collects examples of self-directed roleplay in story mode: a player called Realm Breaker insists a real mobster never drops the act, Kujees plays a boss who enjoys luxury cars until a night out spirals out of control, and Angelo Valentino films his stories in a Martin Scorsese style. Others hunt cryptids, film in first person with the HUD off, play a Punisher-style vigilante clearing out gangs, pull heists while intoxicated, or live ordinary days with coffee, smoke breaks and public transit. One version casts Jason as a meticulous professional and Lucia as a daytime cat burglar who kills only as a last resort. One player is described as recreating scenes from The Godfather in Vice City. Examples come from a r/GTA6 thread on roleplay outside the main story and YouTube videos such as a short film titled "I Played GTA 6 as a Mafia Boss" and a jackfrags cryptid-hunting video. What makes it work is a separate Criminal Profile for Jason and Lucia, ranging from Professional to Irredeemable. It tracks violence: knocking out guards pushes you toward Professional, needless brutality toward Psycho, and the profile affects the ending. Story mode has no servers or admins, so everything here is self-directed.
 
-### Lucia Caminos Becomes Instagram's New It-Girl - and Her Makeup Smudges if You Don't Touch It Up
-- Category: Community · Stars: 3/5 · Published: 2026-12-20T02:46:55.991592+00:00
-- Page: https://vicecityhub.github.io/vicecityhub/n/4445-lucia-caminos-becomes-instagram-s-new-it-girl-and-her-makeup-smudges-i/ · Source: https://vgtimes.com/gaming-news/178235-lucia-caminos-becomes-instagrams-new-it-girl-as-gta-6-fans-recreate-her-looks.html
+### Fans Debate the "Lucia Theory": Does Rockstar's Story Put Her in More Danger Than Jason?
+- Category: Community · Stars: 2/5 · Published: 2026-12-20T02:46:55.991592+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4446-fans-debate-the-lucia-theory-does-rockstar-s-story-put-her-in-more-dan/ · Source: https://vgtimes.com/gaming-news/178119-gta-6-fans-say-lucia-gets-more-abuse-than-jason-is-there-a-pattern.html
 
-Lucia Caminos has become a social media trend. According to VGTimes, beauty and fashion accounts on Instagram copy her hair and makeup, and players stage photo-mode shoots and share outfit guides. It's community fashion, not an official Rockstar campaign. A small detail that players noticed: Lucia's makeup breaks down over time. It smudges if worn too long, and rain or swimming can wash it off, so she needs touch-ups. VGTimes reports it as a game detail, not an official Rockstar statement. The character is also winning awards: she took Best New Character at the PlayStation Blog Awards, narrowly ahead of Jason.
-
-### GTA 6 Wins Nine Platinum Trophies at the PlayStation Blog Awards - Lucia Edges Out Jason for Best New Character
-- Category: Official · Stars: 4/5 · Published: 2026-12-20T02:46:37.445765+00:00
-- Page: https://vicecityhub.github.io/vicecityhub/n/4441-gta-6-wins-nine-platinum-trophies-at-the-playstation-blog-awards-lucia/ · Source: https://vgtimes.com/gaming-news/178200-grand-theft-auto-vi-wins-nine-platinum-trophies-at-playstation-blog-awards.html
-
-GTA 6 swept the PlayStation Blog Game of the Year 2026 awards, announced December 18, with nine Platinum trophies out of 19 categories (voting opened December 1). The wins: Best PS5 Game, Best Story, Best Graphical Showcase, Best Art Direction, Best Audio Design, Best Soundtrack, Best Accessibility Features, Best Use of DualSense and Best New Character, which went to Lucia Caminos. Lucia edged out Jason Duval by a "razor-thin margin." Rockstar Games also won Studio of the Year, and GTA Online took Best Ongoing Game. Other Platinum winners included Call of Duty: Modern Warfare 4 (Best Multiplayer), Hades 2 (Best Independent Game), The Witcher 3 (Best Re-release) and The Witcher 4 (Most Anticipated Game of 2027 and Beyond). The awards follow The Game Awards on December 10, where GTA 6 reportedly won eight of its nine nominations. The PS Blog results are fan votes, which makes them a measure of popularity, not critic scores.
+Some fans argue that Lucia faces more danger and violence than Jason across the story, sharing clips as support. The discussion is a community debate. VGTimes notes the clips don't prove Rockstar intended any pattern, and Rockstar hasn't commented. It's a good example of how fans are reading the finished story scene by scene.
 
 ### A Ladder Doubles Your Loot Bag in GTA 6 - and Players Are Already Racing the Next Patch
 - Category: Community · Stars: 4/5 · Published: 2026-12-20T02:46:37.445765+00:00
 - Page: https://vicecityhub.github.io/vicecityhub/n/4442-a-ladder-doubles-your-loot-bag-in-gta-6-and-players-are-already-racing/ · Source: https://vgtimes.com/gaming-news/178184-how-to-use-gta-6s-ladder-glitch-to-double-your-stash-bag.html
 
 TheGamer tested a new money exploit that was also covered by Power Up Gaming on December 17. A loot bag holding marked bills, drugs and jewelry reportedly roughly doubles in value with each successful ladder climb. It needs only one protagonist and an ordinary ladder, with no vehicle, second character or save reload. As described: put all three kinds of valuables in one bag, drop it by a ladder (one tower between Crosstown and Bayside is the example), pick it up and start climbing almost immediately. The timing is tight: the climb has to begin after the pickup starts but before its animation ends, and sources disagree on whether you should stand sideways or face away first. One player claims a bag reached 1,000,000 dollars, but that is an individual result, not a guaranteed amount. Not patched as of the report. Rockstar has already patched earlier tricks: the drop-and-pickup duplication stopped working in update 1.003.001 on December 8, and a stash-bag glitch was quietly fixed. Other glitches that outlets are tracking: a second first-person mode glitch after the first was patched, a warehouse full of weapons, and registering a tank. Glitches can disappear without notice, so don't build your progress around them.
+
+### GTA 6 Wins Nine Platinum Trophies at the PlayStation Blog Awards - Lucia Edges Out Jason for Best New Character
+- Category: Official · Stars: 4/5 · Published: 2026-12-20T02:46:37.445765+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4441-gta-6-wins-nine-platinum-trophies-at-the-playstation-blog-awards-lucia/ · Source: https://vgtimes.com/gaming-news/178200-grand-theft-auto-vi-wins-nine-platinum-trophies-at-playstation-blog-awards.html
+
+GTA 6 swept the PlayStation Blog Game of the Year 2026 awards, announced December 18, with nine Platinum trophies out of 19 categories (voting opened December 1). The wins: Best PS5 Game, Best Story, Best Graphical Showcase, Best Art Direction, Best Audio Design, Best Soundtrack, Best Accessibility Features, Best Use of DualSense and Best New Character, which went to Lucia Caminos. Lucia edged out Jason Duval by a "razor-thin margin." Rockstar Games also won Studio of the Year, and GTA Online took Best Ongoing Game. Other Platinum winners included Call of Duty: Modern Warfare 4 (Best Multiplayer), Hades 2 (Best Independent Game), The Witcher 3 (Best Re-release) and The Witcher 4 (Most Anticipated Game of 2027 and Beyond). The awards follow The Game Awards on December 10, where GTA 6 reportedly won eight of its nine nominations. The PS Blog results are fan votes, which makes them a measure of popularity, not critic scores.
 
 ### Take-Two Files a New DMCA Against 12 GitHub Repos Behind Unofficial GTA 6 PC Ports - Nexus Mods Tells Fans to Wait
 - Category: Official · Stars: 5/5 · Published: 2026-12-20T02:46:37.445765+00:00

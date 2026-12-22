@@ -1,12 +1,12 @@
 {
   "name": "Vice City Hub",
   "version": "12.0.0",
-  "generated_at": "2026-12-22T06:01:38.445Z",
+  "generated_at": "2026-12-22T18:39:45.835Z",
   "note": "Static snapshots refreshed on every deploy (~6h). For real-time data and purchases use the live Agent API.",
   "feeds": {
     "news": {
       "url": "https://vicecityhub.github.io/vicecityhub/data/news.json",
-      "count": 9,
+      "count": 12,
       "live": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/news"
     },
     "catalog": {
