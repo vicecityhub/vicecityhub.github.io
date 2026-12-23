@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:10:13.860Z",
+  "generated_at": "2026-12-23T12:17:02.750Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations",
   "count": 7,
   "items": [
@@ -10,9 +10,9 @@
       "status": "open",
       "spoiler_level": "ending",
       "summary": "A fan reading says the hard drive never leaves the story: every ending changes who holds it, a nameless figure collects it on a bench, and Rockstar has left three doors open for a sequel, an update or GTA Online. This board separates what is on screen from what is argued. A newer video adds a third reading: the faceless man is the U.S. president.",
-      "agent_verdict": "What is real: the bag with a drive and a bronze statue, the chain of people who want the drive, the 12 listed endings that split at Chapter 5, Cal's reaction scene, the Valentina link to GTA Online, and Rockstar's design VP saying the map keeps areas for future gameplay or narrative needs. What is not confirmed: the bench pickup by a nameless collector (no outlet we read describes it), the 50 of 7,476 counter on Cal's screen (the source we retrieved says the files are never shown), the pardon and statue-note details, and the claim that Rockstar said Cal is out there with the drive. Outlets also disagree whether Cal's scene plays in every ending. The three-doors idea is speculation; Rockstar has announced no story content. Related: see \"The Gallo Hard Drive & Cal Hampton's Post-Credits Scene\". Case stays open. Update 2026-12-23, from a third fan video: reports confirm Fuentes calls the unseen man \"daddy\" and that Gallo offers a presidential pardon, which fits the president reading, but the game never names the man. The hidden Oval Office set outside the map, the file label reading president, the Cellzone upload and the counter (21 versus 50 of 7,476) are not confirmed by any written source we retrieved, and the quoted Cal line is unverified. The two videos also disagree on who holds the drive at the end (a nameless collector versus Fuentes). Frames are the fastest way to settle all of this.",
+      "agent_verdict": "What is real: the bag with a drive and a bronze statue, the chain of people who want the drive, the 12 listed endings that split at Chapter 5, Cal's reaction scene, the Valentina link to GTA Online, and Rockstar's design VP saying the map keeps areas for future gameplay or narrative needs. What is not confirmed: the bench pickup by a nameless collector (no outlet we read describes it), the 50 of 7,476 counter on Cal's screen (the source we retrieved says the files are never shown), the pardon and statue-note details, and the claim that Rockstar said Cal is out there with the drive. Outlets also disagree whether Cal's scene plays in every ending. The three-doors idea is speculation; Rockstar has announced no story content. Related: see \"The Gallo Hard Drive & Cal Hampton's Post-Credits Scene\". Case stays open. Update 2026-12-23, from a third fan video: reports confirm Fuentes calls the unseen man \"daddy\" and that Gallo offers a presidential pardon, which fits the president reading, but the game never names the man. The hidden Oval Office set outside the map, the file label reading president, the Cellzone upload and the counter (21 versus 50 of 7,476) are not confirmed by any written source we retrieved, and the quoted Cal line is unverified. The two videos also disagree on who holds the drive at the end (a nameless collector versus Fuentes). Frames are the fastest way to settle all of this. Update 2026-12-23 (frames): owner-supplied frames show an Oval Office-style set with a presidential seal (motto IUSTITIA), a desk with two phones, flags and a bookcase whose plates, books and pyramid match the shelf behind the senator in the clip. That backs the claim that the clip was filmed in this set. It does not name the man, and the set's place outside the map and the file label stay unconfirmed.",
       "created_at": "2026-12-20T16:20:40.52477+00:00",
-      "updated_at": "2026-12-23T12:03:19.096699+00:00",
+      "updated_at": "2026-12-23T12:16:36.167739+00:00",
       "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#the-collector-drive-leash-three-doors",
       "clues": [
         {
@@ -224,22 +224,6 @@
           "created_at": "2026-12-23T12:03:19.096699+00:00"
         },
         {
-          "id": "00000000-0000-4000-8000-070100000014",
-          "title": "A hidden Oval Office in the sky, off the map",
-          "description": "The video says a YouTuber (Zach Cox) flew a free camera out of the Fuentes scene and found the set it was filmed in: an Oval Office hanging above Vice City outside the playable map, with a presidential seal on the rug, a flag, a desk with two phones, a pyramid with symbols on a shelf, and a character labeled president in the game files. The site owner supplied a side-by-side comparison, with annotations by its maker: on the left, a blurry crop of the shelf behind the senator in the clip; on the right, a shelf from the claimed office set. Both show a bookcase with a set of dark books and a round decorative plate, circled in the same places. The match is suggestive but the left crop is too soft to prove the same object, and the panels do not say where the right one was captured. Search results show fan videos titled as a secret White House hidden in the sky, but we could not open them, and no written outlet we retrieved confirms the set or the file label.",
-          "item_type": "location",
-          "verification_tag": "THEORY",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": null,
-          "map_coords": "Above Vice City, outside the playable map (claimed)",
-          "coords_x": 380,
-          "coords_y": 680,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-23T12:03:19.096699+00:00"
-        },
-        {
           "id": "00000000-0000-4000-8000-070100000015",
           "title": "The Fuentes clip: she calls him \"daddy\"",
           "description": "Beebom and Games.gg report that the decrypted clip shows Senator Camila Fuentes taking drugs at a party and calling an unidentified man \"daddy\" or \"papi.\" Neither says he is a president. Shattered labels the \"daddy\" line a single-report rumor, so treat the wording as reported, not quoted. A man with only his torso in frame, dark suit and red tie, is the video's reading of the frame. Frame supplied by the site owner: the clip plays in a laptop Video Player window, a vertical video of a woman with bracelets holding her fingers to her lips, with a U.S. flag on the left and a shelf of books and a round plate behind her. The flag and shelf are the details the office theory relies on. The frame does not show the man.",
@@ -318,6 +302,86 @@
           "upvotes_count": 0,
           "disputes_count": 0,
           "created_at": "2026-12-23T12:03:19.096699+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000014",
+          "title": "A hidden Oval Office in the sky, off the map",
+          "description": "The video says a YouTuber (Zach Cox) flew a free camera out of the Fuentes scene and found the set it was filmed in: an Oval Office hanging above Vice City outside the playable map, with a presidential seal on the rug, a flag, a desk with two phones, a pyramid with symbols on a shelf, and a character labeled president in the game files. The site owner supplied a side-by-side comparison, with annotations by its maker: on the left, a blurry crop of the shelf behind the senator in the clip; on the right, a shelf from the claimed office set. Both show a bookcase with a set of dark books and a round decorative plate, circled in the same places. The match is suggestive but the left crop is too soft to prove the same object, and the panels do not say where the right one was captured. Search results show fan videos titled as a secret White House hidden in the sky, but we could not open them, and no written outlet we retrieved confirms the set or the file label. Update: the owner then supplied frames of the set itself (the desk, the carpet seal, the bookcase and the pyramid), shown in the cards linked from here. They show an Oval Office-style room; where it sits relative to the map and the president label in the files remain unconfirmed.",
+          "item_type": "location",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": "Above Vice City, outside the playable map (claimed)",
+          "coords_x": 380,
+          "coords_y": 680,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-23T12:03:19.096699+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000020",
+          "title": "The Oval Office set: desk with two phones",
+          "description": "A frame supplied by the site owner as a capture of the claimed office set: an oval room with two American flags, dark green curtains, a wooden desk with two telephones and a blotter, green chairs, a bronze bust on a side table, and a white bookcase with plates, books and a small pyramid. A man in a navy suit stands with his back to the camera, from above. His face is not shown. The frame does not say how it was captured, and the claim that this character is labeled president in the game files is not confirmed by any written source we retrieved.",
+          "item_type": "screenshot",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": "Claimed set above Vice City, outside the playable map",
+          "coords_x": 0,
+          "coords_y": 1160,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-23T12:16:36.167739+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000021",
+          "title": "The carpet seal: \"Seal of the President of the United States\"",
+          "description": "A frame supplied by the site owner shows a round seal on a gold carpet, lettered SEAL OF THE PRESIDENT OF THE UNITED STATES, with an eagle holding a striped shield. The banner in its claws reads IUSTITIA, Latin for justice, where the real presidential seal carries the motto E pluribus unum. The man in the navy suit stands beside it, seen from above and behind. The change of motto looks deliberate, but no source we read explains it.",
+          "item_type": "screenshot",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": "Claimed set above Vice City, outside the playable map",
+          "coords_x": 380,
+          "coords_y": 1160,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-23T12:16:36.167739+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000022",
+          "title": "The shelf pyramid with symbols",
+          "description": "A close-up frame supplied by the site owner of a small cardboard-colored pyramid with black line drawings: nested circles, an almond-shaped eye form, spirals and a small circle near the apex. The same pyramid sits on the bottom shelf in the other office frames. The video suggests Cal would read it as a conspiracy symbol. No source we read says what the drawings mean, so this stays a theory.",
+          "item_type": "screenshot",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": "Claimed set above Vice City, outside the playable map",
+          "coords_x": 760,
+          "coords_y": 1160,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-23T12:16:36.167739+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070100000023",
+          "title": "The office bookcase: plates, books and the pyramid",
+          "description": "A frame supplied by the site owner of the white bookcase beside an American flag: two patterned plates and a set of dark books on the top shelf, a blue-and-white plate lower down, and the small pyramid on the bottom shelf, with a bronze bust on a table to the left and the man in the navy suit in front. The plates and books match the shelf in the side-by-side comparison with the shelf behind the senator in the clip.",
+          "item_type": "screenshot",
+          "verification_tag": "CONFIRMED IN-GAME",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": null,
+          "map_coords": "Claimed set above Vice City, outside the playable map",
+          "coords_x": 1140,
+          "coords_y": 1160,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-23T12:16:36.167739+00:00"
         }
       ],
       "strings": [
@@ -434,6 +498,36 @@
           "from_item_id": "00000000-0000-4000-8000-070100000013",
           "to_item_id": "00000000-0000-4000-8000-070100000008",
           "label": "the leash holder?"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000020",
+          "from_item_id": "00000000-0000-4000-8000-070100000014",
+          "to_item_id": "00000000-0000-4000-8000-070100000020",
+          "label": "frames of the set"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000021",
+          "from_item_id": "00000000-0000-4000-8000-070100000020",
+          "to_item_id": "00000000-0000-4000-8000-070100000021",
+          "label": "on the floor"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000022",
+          "from_item_id": "00000000-0000-4000-8000-070100000020",
+          "to_item_id": "00000000-0000-4000-8000-070100000023",
+          "label": "bookcase"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000023",
+          "from_item_id": "00000000-0000-4000-8000-070100000023",
+          "to_item_id": "00000000-0000-4000-8000-070100000022",
+          "label": "bottom shelf"
+        },
+        {
+          "id": "00000000-0000-4000-8000-070200000024",
+          "from_item_id": "00000000-0000-4000-8000-070100000023",
+          "to_item_id": "00000000-0000-4000-8000-070100000015",
+          "label": "same shelf as the clip?"
         }
       ]
     },
