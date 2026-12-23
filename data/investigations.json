@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:56:42.079Z",
+  "generated_at": "2026-12-23T22:30:19.675Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations",
   "count": 7,
   "items": [
@@ -887,8 +887,8 @@
           "author_name": "Hub Analyst Desk",
           "source_url": null,
           "map_coords": "Claimed set above Vice City, outside the playable map",
-          "coords_x": 1140,
-          "coords_y": 1160,
+          "coords_x": 1216,
+          "coords_y": 1037,
           "upvotes_count": 0,
           "disputes_count": 0,
           "created_at": "2026-12-23T12:16:36.167739+00:00"
