@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:25:00.365Z",
+  "generated_at": "2026-12-23T12:50:18.830Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations",
   "count": 7,
   "items": [
@@ -10,9 +10,9 @@
       "status": "open",
       "spoiler_level": "ending",
       "summary": "A fan reading says the hard drive never leaves the story: every ending changes who holds it, a nameless figure collects it on a bench, and Rockstar has left three doors open for a sequel, an update or GTA Online. This board separates what is on screen from what is argued. A newer video adds a third reading: the faceless man is the U.S. president.",
-      "agent_verdict": "What is real: the bag with a drive and a bronze statue, the chain of people who want the drive, the 12 listed endings that split at Chapter 5, Cal's reaction scene, the Valentina link to GTA Online, and Rockstar's design VP saying the map keeps areas for future gameplay or narrative needs. What is not confirmed: the bench pickup by a nameless collector (no outlet we read describes it), the 50 of 7,476 counter on Cal's screen (the source we retrieved says the files are never shown), the pardon and statue-note details, and the claim that Rockstar said Cal is out there with the drive. Outlets also disagree whether Cal's scene plays in every ending. The three-doors idea is speculation; Rockstar has announced no story content. Related: see \"The Gallo Hard Drive & Cal Hampton's Post-Credits Scene\". Case stays open. Update 2026-12-23, from a third fan video: reports confirm Fuentes calls the unseen man \"daddy\" and that Gallo offers a presidential pardon, which fits the president reading, but the game never names the man. The hidden Oval Office set outside the map, the file label reading president, the Cellzone upload and the counter (21 versus 50 of 7,476) are not confirmed by any written source we retrieved, and the quoted Cal line is unverified. The two videos also disagree on who holds the drive at the end (a nameless collector versus Fuentes). Frames are the fastest way to settle all of this. Update 2026-12-23 (frames): owner-supplied frames show an Oval Office-style set with a presidential seal (motto IUSTITIA), a desk with two phones, flags and a bookcase whose plates, books and pyramid match the shelf behind the senator in the clip. That backs the claim that the clip was filmed in this set. It does not name the man, and the set's place outside the map and the file label stay unconfirmed. Update 2026-12-23 (tie): a side-by-side of the red patterned tie in the clip and on the man in the office set suggests the same character model. That is a visual match, not an identification: the game names no one.",
+      "agent_verdict": "What is real: the bag with a drive and a bronze statue, the chain of people who want the drive, the 12 listed endings that split at Chapter 5, Cal's reaction scene, the Valentina link to GTA Online, and Rockstar's design VP saying the map keeps areas for future gameplay or narrative needs. What is not confirmed: the bench pickup by a nameless collector (no outlet we read describes it), the 50 of 7,476 counter on Cal's screen (the source we retrieved says the files are never shown), the pardon and statue-note details, and the claim that Rockstar said Cal is out there with the drive. Outlets also disagree whether Cal's scene plays in every ending. The three-doors idea is speculation; Rockstar has announced no story content. Related: see \"The Gallo Hard Drive & Cal Hampton's Post-Credits Scene\". Case stays open. Update 2026-12-23, from a third fan video: reports confirm Fuentes calls the unseen man \"daddy\" and that Gallo offers a presidential pardon, which fits the president reading, but the game never names the man. The hidden Oval Office set outside the map, the file label reading president, the Cellzone upload and the counter (21 versus 50 of 7,476) are not confirmed by any written source we retrieved, and the quoted Cal line is unverified. The two videos also disagree on who holds the drive at the end (a nameless collector versus Fuentes). Frames are the fastest way to settle all of this. Update 2026-12-23 (frames): owner-supplied frames show an Oval Office-style set with a presidential seal (motto IUSTITIA), a desk with two phones, flags and a bookcase whose plates, books and pyramid match the shelf behind the senator in the clip. That backs the claim that the clip was filmed in this set. It does not name the man, and the set's place outside the map and the file label stay unconfirmed. Update 2026-12-23 (tie): a side-by-side of the red patterned tie in the clip and on the man in the office set suggests the same character model. That is a visual match, not an identification: the game names no one. Update 2026-12-23 (counters): an owner-supplied frame shows Cal's Decrypting window at 68 / 7470 and a Data Transfer window at 7215 / 7470. That fits a moving counter (21, 50, 68 in the videos) but the total reads 7470 rather than 7,476, and the transfer window's percentage does not match its numbers, so we treat the exact figures as unsettled until a sharper frame exists.",
       "created_at": "2026-12-20T16:20:40.52477+00:00",
-      "updated_at": "2026-12-23T12:24:36.527852+00:00",
+      "updated_at": "2026-12-23T12:49:51.533039+00:00",
       "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#the-collector-drive-leash-three-doors",
       "clues": [
         {
@@ -273,14 +273,14 @@
         },
         {
           "id": "00000000-0000-4000-8000-070100000018",
-          "title": "Cellzone and the counter: 21 or 50 of 7,476",
-          "description": "Both videos say Cal's screen and Gallo's computer show a counter to 7,476 files, and the third says the copy uploads to a server called Cellzone. They quote different progress on Cal's screen (21 versus 50 of 7,476), which fits a counter that moves but needs a frame to settle. GTA6Resources says the files are never shown and does not mention the counter or Cellzone, so none of this is confirmed in writing.",
-          "item_type": "note",
-          "verification_tag": "THEORY",
+          "title": "The counters: Decrypting 68 and Data Transfer 7,215 of 7,470",
+          "description": "A two-panel frame supplied by the site owner. Left: a Decrypting window over a file manager reads 68 / 7470 with Progress 1%. Right: a Data Transfer window over an ornate gold monogram reads 7215 / 7470 with Progress 92%. Three things stand out. The total on both windows reads 7470, not 7,476 as two videos say; the frame is soft, so the last digit may be misread and a sharper capture should settle it. 68 of 7470 is about 1%, which fits the label, but 7215 of 7470 is about 97%, not 92%, so either the digits or the label are misread or the two numbers count different things. And Cal's counter at 68 fits the earlier videos' 21 and 50 as moments of one counter that keeps moving. The name Cellzone is not visible in this frame, and GTA6Resources, the only written source we read on the scene, mentions neither counter nor Cellzone.",
+          "item_type": "screenshot",
+          "verification_tag": "CONFIRMED IN-GAME",
           "source_type": "agent",
           "author_name": "Hub Analyst Desk",
           "source_url": null,
-          "map_coords": "Gallo's penthouse and Cal's deck",
+          "map_coords": "Cal's laptop (left) and Gallo's computer (right), per the owner",
           "coords_x": 380,
           "coords_y": 920,
           "upvotes_count": 0,
