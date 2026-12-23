@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:49:29.282Z",
+  "generated_at": "2026-12-23T21:51:11.062Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/rp/servers",
   "count": 100,
   "items": [
@@ -23,7 +23,7 @@
       "id": "924774ea-e22a-4db2-afdb-e38672f3d9fe",
       "name": "Fam 2.0 @REBIRTHZVPS",
       "status": "ONLINE",
-      "online_count": 405,
+      "online_count": 401,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -116,7 +116,7 @@
       "id": "745a8db5-dab4-4c0c-b51b-1d2558472636",
       "name": "SlaxRP Romania",
       "status": "ONLINE",
-      "online_count": 879,
+      "online_count": 870,
       "max_players": 1400,
       "tags": [
         "Public",
@@ -171,7 +171,7 @@
       "id": "5d805631-bc73-40d6-98db-4007fff45386",
       "name": "RIA ROLEPLAY NON-WHITELIST",
       "status": "ONLINE",
-      "online_count": 457,
+      "online_count": 448,
       "max_players": 1881,
       "tags": [
         "Public",
@@ -302,7 +302,7 @@
       "id": "5e1a0d36-a11b-40ce-9c90-0356297bacc1",
       "name": "CIDADE GRANDE",
       "status": "ONLINE",
-      "online_count": 595,
+      "online_count": 604,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -319,7 +319,7 @@
       "id": "147a35e1-0166-4952-9992-ea5542e405c6",
       "name": "Grave RP",
       "status": "ONLINE",
-      "online_count": 604,
+      "online_count": 605,
       "max_players": 700,
       "tags": [
         "Public",
@@ -336,7 +336,7 @@
       "id": "0e8b5f85-c261-421f-a84b-8ac8301d0d95",
       "name": "Apollo Networks",
       "status": "ONLINE",
-      "online_count": 35,
+      "online_count": 33,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -449,7 +449,7 @@
       "id": "4b67e643-61d4-41b4-972d-3046d0def9f1",
       "name": "FLUXO ROLEPLAY OFICIAL",
       "status": "ONLINE",
-      "online_count": 886,
+      "online_count": 894,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -484,7 +484,7 @@
       "id": "843d8a1c-db83-404e-8a55-ada6fd2d2379",
       "name": "XEN ROLEPLAY NON WHITELIST",
       "status": "ONLINE",
-      "online_count": 254,
+      "online_count": 261,
       "max_players": 999,
       "tags": [
         "Public",
@@ -522,7 +522,7 @@
       "id": "837b6840-7e79-4149-be93-4e37541e10d5",
       "name": "RevolutionRP",
       "status": "ONLINE",
-      "online_count": 622,
+      "online_count": 617,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -635,7 +635,7 @@
       "id": "5ef84319-2bc9-4bd7-8c37-d369c91beb91",
       "name": "SPAINROL OFICIAL LO QUE QUEDA DE ROL",
       "status": "ONLINE",
-      "online_count": 361,
+      "online_count": 359,
       "max_players": 2025,
       "tags": [
         "Public",
@@ -675,7 +675,7 @@
       "id": "2c3cf159-5fcf-4fd8-9d68-e306814105c9",
       "name": "PRO4KINGS ROMANIA",
       "status": "ONLINE",
-      "online_count": 188,
+      "online_count": 179,
       "max_players": 1150,
       "tags": [
         "Public",
@@ -831,7 +831,7 @@
       "id": "02a8e23e-9271-4db0-96e7-2a4a95d337db",
       "name": "New Era Roleplay",
       "status": "ONLINE",
-      "online_count": 28,
+      "online_count": 27,
       "max_players": 450,
       "tags": [
         "Allowlist",
@@ -847,7 +847,7 @@
       "id": "e9cddd89-5a87-42f8-9d59-8c1594e28bfb",
       "name": "FlashWorld FA",
       "status": "ONLINE",
-      "online_count": 370,
+      "online_count": 362,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -926,7 +926,7 @@
       "id": "aa0dea9b-16e4-4ce5-84f2-bd65420abcee",
       "name": "SE5 Revolucija Testni",
       "status": "ONLINE",
-      "online_count": 137,
+      "online_count": 135,
       "max_players": 160,
       "tags": [
         "Allowlist",
@@ -1041,7 +1041,7 @@
       "id": "e88f22ad-47d1-4985-99b9-d47053396019",
       "name": "Balkan Vortex Roleplay",
       "status": "ONLINE",
-      "online_count": 109,
+      "online_count": 112,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -1063,7 +1063,7 @@
       "id": "a3638fed-cbb4-4ec1-9b05-1185431689c3",
       "name": "GL1TCH NYC V5 Story-Driven RPFemale S",
       "status": "ONLINE",
-      "online_count": 1,
+      "online_count": 0,
       "max_players": 150,
       "tags": [
         "Allowlist",
@@ -1107,7 +1107,7 @@
       "id": "949eaf11-0bde-40a5-99c1-ee3caea8ca5e",
       "name": "MyRP.pl",
       "status": "ONLINE",
-      "online_count": 292,
+      "online_count": 285,
       "max_players": 750,
       "tags": [
         "Public",
@@ -1148,7 +1148,7 @@
       "id": "db447061-83b3-4778-bfd0-1fe258bf0b9e",
       "name": "The Palms OPEN NOW OCTOBER 31ST!",
       "status": "ONLINE",
-      "online_count": 161,
+      "online_count": 164,
       "max_players": 500,
       "tags": [
         "Allowlist",
@@ -1285,7 +1285,7 @@
       "id": "658a8597-deed-4a0e-8f9f-9b69111fe993",
       "name": "Game Zone Israel",
       "status": "ONLINE",
-      "online_count": 112,
+      "online_count": 110,
       "max_players": 600,
       "tags": [
         "Public",
@@ -1320,7 +1320,7 @@
       "id": "f07f3a02-8807-40bd-97bd-fe87b24e3379",
       "name": "California Roleplay",
       "status": "ONLINE",
-      "online_count": 242,
+      "online_count": 243,
       "max_players": 350,
       "tags": [
         "Public",
@@ -1379,7 +1379,7 @@
       "id": "6886359f-1062-4321-8c1f-2b795b0df314",
       "name": "Rolas Academy ESP",
       "status": "ONLINE",
-      "online_count": 140,
+      "online_count": 147,
       "max_players": 1000,
       "tags": [
         "Public",
@@ -1518,7 +1518,7 @@
       "id": "e7b96839-cd9b-4363-a6a9-30dd9f900e0c",
       "name": "CityLife RP 3.0 FRESH WIPE",
       "status": "ONLINE",
-      "online_count": 97,
+      "online_count": 94,
       "max_players": 300,
       "tags": [
         "Public",
@@ -1675,7 +1675,7 @@
       "id": "d3f70af1-1057-492e-ade7-3b8818c806ee",
       "name": "ReuX FiveM 2.2 HALLOWEEN",
       "status": "ONLINE",
-      "online_count": 81,
+      "online_count": 79,
       "max_players": 200,
       "tags": [
         "Allowlist",
@@ -1711,7 +1711,7 @@
       "id": "13959e10-d435-4745-bf38-d11490e13b0a",
       "name": "BadlandsRP",
       "status": "ONLINE",
-      "online_count": 114,
+      "online_count": 118,
       "max_players": 300,
       "tags": [
         "Public",
@@ -1730,7 +1730,7 @@
       "id": "6babd888-c2c7-4fe1-9801-dc86780cb5c2",
       "name": "Summit RP",
       "status": "ONLINE",
-      "online_count": 88,
+      "online_count": 89,
       "max_players": 200,
       "tags": [
         "Public",
@@ -1752,7 +1752,7 @@
       "id": "cd7f0d97-86e9-4a95-9e6c-cddfad773f6b",
       "name": "Windy Shooting & Scenes",
       "status": "ONLINE",
-      "online_count": 95,
+      "online_count": 93,
       "max_players": 125,
       "tags": [
         "Public",
@@ -1868,7 +1868,7 @@
       "id": "2a7d2b69-dc9d-464b-8909-ae703ffa90f8",
       "name": "The Towns » 18",
       "status": "ONLINE",
-      "online_count": 250,
+      "online_count": 246,
       "max_players": 420,
       "tags": [
         "Allowlist",
