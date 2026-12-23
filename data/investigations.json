@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:03:51.162Z",
+  "generated_at": "2026-12-23T12:10:13.860Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations",
   "count": 7,
   "items": [
@@ -226,7 +226,7 @@
         {
           "id": "00000000-0000-4000-8000-070100000014",
           "title": "A hidden Oval Office in the sky, off the map",
-          "description": "The video says a YouTuber (Zach Cox) flew a free camera out of the Fuentes scene and found the set it was filmed in: an Oval Office hanging above Vice City outside the playable map, with a presidential seal on the rug, a flag, a desk with two phones, a pyramid with symbols on a shelf, and a character labeled president in the game files. Search results show fan videos titled as a secret White House hidden in the sky, but we could not open them, and no written outlet we retrieved confirms the set or the file label. Needs frames of the shelf behind Fuentes next to the shelf in the office.",
+          "description": "The video says a YouTuber (Zach Cox) flew a free camera out of the Fuentes scene and found the set it was filmed in: an Oval Office hanging above Vice City outside the playable map, with a presidential seal on the rug, a flag, a desk with two phones, a pyramid with symbols on a shelf, and a character labeled president in the game files. The site owner supplied a side-by-side comparison, with annotations by its maker: on the left, a blurry crop of the shelf behind the senator in the clip; on the right, a shelf from the claimed office set. Both show a bookcase with a set of dark books and a round decorative plate, circled in the same places. The match is suggestive but the left crop is too soft to prove the same object, and the panels do not say where the right one was captured. Search results show fan videos titled as a secret White House hidden in the sky, but we could not open them, and no written outlet we retrieved confirms the set or the file label.",
           "item_type": "location",
           "verification_tag": "THEORY",
           "source_type": "agent",
@@ -242,8 +242,8 @@
         {
           "id": "00000000-0000-4000-8000-070100000015",
           "title": "The Fuentes clip: she calls him \"daddy\"",
-          "description": "Beebom and Games.gg report that the decrypted clip shows Senator Camila Fuentes taking drugs at a party and calling an unidentified man \"daddy\" or \"papi.\" Neither says he is a president. Shattered labels the \"daddy\" line a single-report rumor, so treat the wording as reported, not quoted. A man with only his torso in frame, dark suit and red tie, is the video's reading of the frame.",
-          "item_type": "note",
+          "description": "Beebom and Games.gg report that the decrypted clip shows Senator Camila Fuentes taking drugs at a party and calling an unidentified man \"daddy\" or \"papi.\" Neither says he is a president. Shattered labels the \"daddy\" line a single-report rumor, so treat the wording as reported, not quoted. A man with only his torso in frame, dark suit and red tie, is the video's reading of the frame. Frame supplied by the site owner: the clip plays in a laptop Video Player window, a vertical video of a woman with bracelets holding her fingers to her lips, with a U.S. flag on the left and a shelf of books and a round plate behind her. The flag and shelf are the details the office theory relies on. The frame does not show the man.",
+          "item_type": "screenshot",
           "verification_tag": "CONFIRMED IN-GAME",
           "source_type": "agent",
           "author_name": "Hub Analyst Desk",
