@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2026-12-22T18:39:45.835Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2026-12-23T04:32:29.663Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
@@ -522,7 +522,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **Game Zone Israel** [ONLINE] — General public FiveM roleplay server (Hebrew). Built on ESX. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/am35ok
 - **Switch Roleplay** [ONLINE] — General public FiveM roleplay server. Built on Qbox. Features: police, EMS, gangs, economy, drugs, heists. — connect: https://cfx.re/join/lee4koo
 - **California Roleplay** [ONLINE] — General public FiveM roleplay server. Features: police, gangs, businesses, drugs, in-game voice. — connect: https://cfx.re/join/ajv9r5
-- **City Of Love** [ONLINE] — Semi-serious public FiveM roleplay server. Built on ESX. Features: police, EMS, economy, businesses, racing, in-game voice. — connect: https://cfx.re/join/e6ezjea
+- **City Of Love** [OFFLINE] — Semi-serious public FiveM roleplay server. Built on ESX. Features: police, EMS, economy, businesses, racing, in-game voice. — connect: https://cfx.re/join/e6ezjea
 - **LIBERTY 99** [ONLINE] — General public FiveM roleplay server. Built on vRP. Features: racing, in-game voice. — connect: https://cfx.re/join/oax6pvv
 - **Rolas Academy ESP** [ONLINE] — General public FiveM roleplay server (Spanish). Built on ESX. Features: police, EMS, gangs, economy, jobs, in-game voice. — connect: https://cfx.re/join/xv9vge
 - **DayBreak RP** [ONLINE] — Casual allowlist FiveM roleplay server. Built on QBCore. Features: police, EMS, gangs, economy, jobs, drugs. — connect: https://cfx.re/join/ooylmr
@@ -553,13 +553,31 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **The Pines Roleplay** [ONLINE] — General allowlist FiveM roleplay server. Built on Qbox. Features: police, EMS, gangs, economy, drugs, racing. — connect: https://cfx.re/join/rmmjv7p
 - **IMPERO 14** [ONLINE] — General allowlist FiveM roleplay server (Italian). Built on Qbox. Features: police, EMS, economy, businesses, drugs, racing. — connect: https://cfx.re/join/3vk49z
 
-## Latest news (12)
+## Latest news (16)
 
-### Rockstar x Sideshow: Official GTA 6 Collectible Figures Are Coming
-- Category: Official · Stars: 4/5 · Published: 2026-12-22T15:04:21.605833+00:00
-- Page: https://vicecityhub.github.io/vicecityhub/n/4449-rockstar-x-sideshow-official-gta-6-collectible-figures-are-coming/ · Source: https://vgtimes.com/gaming-news/178346-rockstar-teams-up-with-sideshow-collectibles-for-official-gta-6-figures.html
+### Kiss and Rob: The Jason and Lucia Kissing Trick That Shakes Off the Cops
+- Category: Community · Stars: 4/5 · Published: 2026-12-22T18:39:48.410112+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4452-kiss-and-rob-the-jason-and-lucia-kissing-trick-that-shakes-off-the-cop/ · Source: https://vgtimes.com/gaming-news/178288-gta-6-kissing-trick-lets-jason-and-lucia-lose-the-cops-and-clear-out-stores.html
 
-Sideshow Collectibles and Rockstar Games have officially announced a partnership to produce GTA 6 collectible figures, reported on December 20. The figures are expected to be 1:6 scale, roughly 12 inches tall, with interchangeable accessories and tailored real-fabric outfits, though no prototypes or character lineup have been shown. Jason and Lucia are the obvious bets. There is no price or release date yet. Similar Sideshow limited editions usually cost between 200 and 300 dollars. Free pre-registration is already live on Sideshow's website with no obligation to buy, and Sideshow promises exciting new reveals in the coming weeks. Meanwhile, an unofficial 1:4 Mandy Russell figure from FableForm Studio is not affiliated with Rockstar. GTA 6 launched November 19 on PS5 and Xbox Series X/S.
+Players report a romance mechanic that doubles as a getaway tool. Once Jason and Lucia's relationship reaches level 3 or 4, a kiss option appears in the action menu. Break line of sight with the police, target your partner and hold the button: when the radial meter fills, the couple locks into a long kiss, the minimap icon turns gray, and the game treats it like hiding in a bush, so the pursuit drops. Holding a long kiss before a store or bank robbery reportedly makes patrons leave, so there are no witnesses. VGTimes cites Power Up Gaming for the claim and does not name the discoverer. No word from Rockstar and no patch yet, but weekly fixes mean the window may be short.
+
+### Unofficial GTA 6 Build Tested on a 2014 GTX 980: 44 to 53 FPS With Frame Gen
+- Category: Community · Stars: 3/5 · Published: 2026-12-22T18:39:48.410112+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4453-unofficial-gta-6-build-tested-on-a-2014-gtx-980-44-to-53-fps-with-fram/ · Source: https://vgtimes.com/gaming-news/178413-unofficial-gta-6-pc-version-runs-on-a-12-year-old-nvidia-gpu-how-many-fps-did-the-legendary-gtx-980-deliver.html
+
+A tester called TheFutrix ran the unofficial PC build known as LARP on four NVIDIA cards, VGTimes reported on December 21. The GTX 980 with 4 GB at 1080p medium managed about 24 FPS native and 44 to 53 FPS with FSR 3 frame generation. The RTX 2070 at 1440p high hit about 25 native and 46 to 54 with frame gen. The GTX 1080 Ti managed about 31 and 57 to 66, and the RTX 3070 about 38 and 71 to 81, with stutter blamed on VRAM. All used a Ryzen 5 5600 and 32 GB RAM, settings varied, and frame generation figures do not show real rendering performance. Important: this is a build assembled from leaked console files. Take-Two has filed DMCA notices against repositories behind such ports, there is no official PC version, and downloads are a malware and ban gamble. Hub policy: we report it, we do not link it.
+
+### Lucia Wardrobe Glitch Is Back: Players Bypass Rockstar's Second Fix
+- Category: Community · Stars: 3/5 · Published: 2026-12-22T18:39:48.410112+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4454-lucia-wardrobe-glitch-is-back-players-bypass-rockstar-s-second-fix/ · Source: https://vgtimes.com/gaming-news/178304-gta-6s-lucia-wardrobe-glitches-are-back-as-players-bypass-rockstars-fixes.html
+
+Outfit glitches that make Lucia's clothing disappear in certain combinations are back after two Rockstar patches, VGTimes reports. The topless version was closed by update 1.003 on November 30, and the bottomless version by 1.003.001 on December 8. Players now use new sequences of clothing purchases and changing-room actions that need no body armor or grenades; a YouTuber published the bottomless method on December 13. The topless effect only works inside the apartment and must be repeated each time, while the bottomless effect carries over outside the store until any clothing change undoes it. Both work on PS5 and Xbox Series X/S. Rockstar has issued no statement, and with fixes landing almost weekly the new methods may not last. The game is PEGI 18.
+
+### No Holiday Update Announced, but Leonida Already Has a Year-Round Christmas House
+- Category: Community · Stars: 2/5 · Published: 2026-12-22T18:39:48.410112+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4455-no-holiday-update-announced-but-leonida-already-has-a-year-round-chris/ · Source: https://www.gtaboom.com/will-gta-6-get-a-christmas-update-heres-whats-in-leonida-right-now-9b5b
+
+GTA BOOM notes that GTA 6 players are heading into Christmas without an announced holiday update. Rockstar's Newswire has not announced festive content for Leonida. What exists: a Christmas house on Sunset Drive in Key Lento, with Santa's sleigh on the roof, a Rudolph Tao speedboat out front and a Festive Poodle in the yard. It lights up after sunset and counts as a WAiNK Curiosity. A new Uncle Jack's Liquor radio ad on WKTT appeared around Thanksgiving, and a modder found unused snow in a build earlier this month, claimed to be meant for online mode, which Rockstar has not confirmed. Update 1.003.001 on December 8 had no festive content, and a December 9 report says GTA 6 Online is not expected before summer 2027. GTA Online does get snowfall from December 17 to January 6.
 
 ### Iran Bans GTA 6: Violence, Nudity and "Unconventional Relationships"
 - Category: Official · Stars: 4/5 · Published: 2026-12-22T15:04:21.605833+00:00
@@ -573,6 +591,12 @@ Iran's gaming regulator has banned the sale and distribution of GTA 6, VGTimes r
 
 Dataminer Roro posted findings from the Xbox version files on the GamingLeaksAndRumours subreddit. Highlights: four crossplay flags including one that may limit matchmaking to friends, a premium currency working-titled Gold Bars separate from cash and Shark Cards, references to Sumo, Capture and Zones modes, twelve sequential mission config files linked to a co-op mode, and 25 Xbox Gaming Services modules for matchmaking, leaderboards and reputation. Roro retracted one claim after a file thought to be multiplayer config turned out to be vehicle tuning data. Insider Tex2 disputes the whole thing, saying references like 32 players are leftovers from Red Dead Redemption 2 files. Rockstar has not commented, and strings in code do not guarantee features will ship. Treat this as an unconfirmed rumor.
 
+### Rockstar x Sideshow: Official GTA 6 Collectible Figures Are Coming
+- Category: Official · Stars: 4/5 · Published: 2026-12-22T15:04:21.605833+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4449-rockstar-x-sideshow-official-gta-6-collectible-figures-are-coming/ · Source: https://vgtimes.com/gaming-news/178346-rockstar-teams-up-with-sideshow-collectibles-for-official-gta-6-figures.html
+
+Sideshow Collectibles and Rockstar Games have officially announced a partnership to produce GTA 6 collectible figures, reported on December 20. The figures are expected to be 1:6 scale, roughly 12 inches tall, with interchangeable accessories and tailored real-fabric outfits, though no prototypes or character lineup have been shown. Jason and Lucia are the obvious bets. There is no price or release date yet. Similar Sideshow limited editions usually cost between 200 and 300 dollars. Free pre-registration is already live on Sideshow's website with no obligation to buy, and Sideshow promises exciting new reveals in the coming weeks. Meanwhile, an unofficial 1:4 Mandy Russell figure from FableForm Studio is not affiliated with Rockstar. GTA 6 launched November 19 on PS5 and Xbox Series X/S.
+
 ### Locked Warehouse Full of Guns Opens With a Character-Switch Glitch
 - Category: Community · Stars: 3/5 · Published: 2026-12-20T02:48:07.32016+00:00
 - Page: https://vicecityhub.github.io/vicecityhub/n/4448-locked-warehouse-full-of-guns-opens-with-a-character-switch-glitch/ · Source: https://powerupgaming.co.uk/2026/12/19/gta-6-glitch-enter-warehouse-full-of-weapons/
@@ -585,12 +609,6 @@ Players found a way into a normally locked weapons warehouse in GTA 6. It sits a
 
 A clip posted on X on December 16 shows a GTA 6 player keeping a tank like any other personal vehicle. Normally garages reject tracked vehicles, so a tank is only good for a temporary joyride. The trick happens during the Chapter 2 mission "Take A Vehicle to Moses": the player uses an SUV to shove a pile of tires under the garage door, propping it open so the shutter does not reject the tank. Moses then registers it, and the tank can be summoned and customized like any other ride. You first need to get the tank through the conspiracy-themed side quests at President Russo's Bunkers, and lining everything up still takes some threading. Rockstar has not commented or patched it yet, but earlier tricks were patched quickly, so expect a fix. Reported by Kotaku, credit to the clip author Themalickwrld.
 
-### Lucia Caminos Becomes Instagram's New It-Girl - and Her Makeup Smudges if You Don't Touch It Up
-- Category: Community · Stars: 3/5 · Published: 2026-12-20T02:46:55.991592+00:00
-- Page: https://vicecityhub.github.io/vicecityhub/n/4445-lucia-caminos-becomes-instagram-s-new-it-girl-and-her-makeup-smudges-i/ · Source: https://vgtimes.com/gaming-news/178235-lucia-caminos-becomes-instagrams-new-it-girl-as-gta-6-fans-recreate-her-looks.html
-
-Lucia Caminos has become a social media trend. According to VGTimes, beauty and fashion accounts on Instagram copy her hair and makeup, and players stage photo-mode shoots and share outfit guides. It's community fashion, not an official Rockstar campaign. A small detail that players noticed: Lucia's makeup breaks down over time. It smudges if worn too long, and rain or swimming can wash it off, so she needs touch-ups. VGTimes reports it as a game detail, not an official Rockstar statement. The character is also winning awards: she took Best New Character at the PlayStation Blog Awards, narrowly ahead of Jason.
-
 ### Ned Luke, GTA 5's Michael, Tells Fans GTA 6's Story Will Beat GTA 5's
 - Category: Community · Stars: 3/5 · Published: 2026-12-20T02:46:55.991592+00:00
 - Page: https://vicecityhub.github.io/vicecityhub/n/4444-ned-luke-gta-5-s-michael-tells-fans-gta-6-s-story-will-beat-gta-5-s/ · Source: https://vgtimes.com/gaming-news/178189-your-head-is-up-your-ass-ned-luke-says-gta-6s-story-will-beat-gta-5s.html
@@ -602,6 +620,12 @@ Ned Luke, the actor who played Michael in GTA 5, answered fans claiming GTA 5's 
 - Page: https://vicecityhub.github.io/vicecityhub/n/4443-gta-6-players-are-building-whole-role-play-lives-in-vice-city-mobsters/ · Source: https://vgtimes.com/gaming-news/178219-gta-6-players-are-building-serious-mafia-role-playing-lives-in-vice-city.html
 
 GTA 6 has no online mode yet, so players are making their own. A GameSpot roundup by Darryn Bonthuys, covered by VGTimes, collects examples of self-directed roleplay in story mode: a player called Realm Breaker insists a real mobster never drops the act, Kujees plays a boss who enjoys luxury cars until a night out spirals out of control, and Angelo Valentino films his stories in a Martin Scorsese style. Others hunt cryptids, film in first person with the HUD off, play a Punisher-style vigilante clearing out gangs, pull heists while intoxicated, or live ordinary days with coffee, smoke breaks and public transit. One version casts Jason as a meticulous professional and Lucia as a daytime cat burglar who kills only as a last resort. One player is described as recreating scenes from The Godfather in Vice City. Examples come from a r/GTA6 thread on roleplay outside the main story and YouTube videos such as a short film titled "I Played GTA 6 as a Mafia Boss" and a jackfrags cryptid-hunting video. What makes it work is a separate Criminal Profile for Jason and Lucia, ranging from Professional to Irredeemable. It tracks violence: knocking out guards pushes you toward Professional, needless brutality toward Psycho, and the profile affects the ending. Story mode has no servers or admins, so everything here is self-directed.
+
+### Lucia Caminos Becomes Instagram's New It-Girl - and Her Makeup Smudges if You Don't Touch It Up
+- Category: Community · Stars: 3/5 · Published: 2026-12-20T02:46:55.991592+00:00
+- Page: https://vicecityhub.github.io/vicecityhub/n/4445-lucia-caminos-becomes-instagram-s-new-it-girl-and-her-makeup-smudges-i/ · Source: https://vgtimes.com/gaming-news/178235-lucia-caminos-becomes-instagrams-new-it-girl-as-gta-6-fans-recreate-her-looks.html
+
+Lucia Caminos has become a social media trend. According to VGTimes, beauty and fashion accounts on Instagram copy her hair and makeup, and players stage photo-mode shoots and share outfit guides. It's community fashion, not an official Rockstar campaign. A small detail that players noticed: Lucia's makeup breaks down over time. It smudges if worn too long, and rain or swimming can wash it off, so she needs touch-ups. VGTimes reports it as a game detail, not an official Rockstar statement. The character is also winning awards: she took Best New Character at the PlayStation Blog Awards, narrowly ahead of Jason.
 
 ### Fans Debate the "Lucia Theory": Does Rockstar's Story Put Her in More Danger Than Jason?
 - Category: Community · Stars: 2/5 · Published: 2026-12-20T02:46:55.991592+00:00
