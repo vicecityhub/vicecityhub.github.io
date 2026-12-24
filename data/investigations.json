@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:58:50.421Z",
+  "generated_at": "2026-12-24T20:00:47.699Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations",
   "count": 8,
   "items": [
@@ -10,7 +10,7 @@
       "status": "in_progress",
       "spoiler_level": "ending",
       "summary": "A fan breakdown of Captain Méndez, the police officer who hunts Jason and Lucia across the whole story: who he really works for, how far he went to frame them as cop killers, and why he wanted a copy of the drive. Written sources confirm much of the chain; the frame-up and his own motives are the video's reading.",
-      "agent_verdict": "The video's auto-captions garble most names. The names in the game, per the written sources we read, are Aldo Méndez, Sergeant Pete Galecki, Officer Miguel Castro, Raul Bautista, Giorgio Gallo, Camila Fuentes (one l), Abe (Abraham) Gonzalez, prosecutor Danica Howard and Deputy Sarah Fitzroy. Confirmed by written sources: Méndez is a VCPD captain who leads the Serious Crime Task Force; one profile says Fuentes hired him to retrieve the drive; he leaves Castro behind at the Grassrivers Visitor Center, where Castro kills Galecki and two officers; Valentina sells Raul to him; Raul dies after naming Méndez and saying Andrea has the drive; Gallo ends up with the drive and uses it to blackmail Fuentes; Méndez later offers Jason and Lucia a deal to split Fuentes's leverage; and in the low-relationship ending he kills them near Grassrivers. Not confirmed anywhere we read, and resting only on the video: that the killings were set up so Jason and Lucia would take the blame, Méndez's exact words on television (the owner's frame confirms the broadcast and its headline \"Police vow justice after nature reserve shoot out\"), that Gallo's cutscene with Fuentes leaves the pardon out, that Fuentes personally refused to sign it, and that Méndez wanted his own copy all along. Two apparent differences between the video and the written sources turned out to be the same scene, per the owner: the yacht in the video is the houseboat at Ocean Beach Marina in games.gg (Raul lived on it), and the truck where the video puts Méndez's offer is the warehouse fight in gta.wiki. Also confirmed by the owner's frames with on-screen subtitles: a line from Mendes saying the suspect is former military, possibly in a drug-induced psychosis, and ending \"Shoot to kill\"; Camila telling the people in Gallo's office to deliver the material right now; Galaki telling the group at the visitor center \"It's safe here\"; and an officer refusing a transfer because Jason \"cannot be transported\". The subtitles spell the names Mendes and Galaki. Case stays in progress. The strongest next step is a frame of the part of the Gallo and Fuentes talk that would show whether the pardon is mentioned. See also the case \"The Collector\" for the drive's later path and the leash.",
+      "agent_verdict": "The video's auto-captions garble most names. The names in the game, per the written sources we read, are Aldo Méndez, Sergeant Pete Galecki, Officer Miguel Castro, Raul Bautista, Giorgio Gallo, Camila Fuentes (one l), Abe (Abraham) Gonzalez, prosecutor Danica Howard and Deputy Sarah Fitzroy. Confirmed by written sources: Méndez is a VCPD captain who leads the Serious Crime Task Force; one profile says Fuentes hired him to retrieve the drive; he leaves Castro behind at the Grassrivers Visitor Center, where Castro kills Galecki and two officers; Valentina sells Raul to him; Raul dies after naming Méndez and saying Andrea has the drive; Gallo ends up with the drive and uses it to blackmail Fuentes; Méndez later offers Jason and Lucia a deal to split Fuentes's leverage; and in the low-relationship ending he kills them near Grassrivers. Not confirmed anywhere we read, and resting only on the video: that the killings were set up so Jason and Lucia would take the blame, Méndez's exact words on television (the owner's frame confirms the broadcast and its headline \"Police vow justice after nature reserve shoot out\"), that Gallo's cutscene with Fuentes leaves the pardon out, that Fuentes personally refused to sign it, and that Méndez wanted his own copy all along. Two apparent differences between the video and the written sources turned out to be the same scene, per the owner: the yacht in the video is the houseboat at Ocean Beach Marina in games.gg (Raul lived on it), and the truck where the video puts Méndez's offer is the warehouse fight in gta.wiki. Also confirmed by the owner's frames with on-screen subtitles: a line from Mendes saying the suspect is former military, possibly in a drug-induced psychosis, and ending \"Shoot to kill\"; Camila telling the people in Gallo's office to deliver the material right now; Galaki telling the group at the visitor center \"It's safe here\"; and an officer refusing a transfer because Jason \"cannot be transported\". The subtitles spell the names Mendes and Galaki. Case stays in progress. The one open point is whether the pardon is mentioned anywhere in the Gallo and Fuentes talk: the owner's frame and the video's garbled captions show no mention, which is not proof. See also the case \"The Collector\" for the drive's later path and the leash.",
       "created_at": "2026-12-24T07:41:48.204033+00:00",
       "updated_at": "2026-12-24T07:41:48.204033+00:00",
       "url": "https://vicecityhub.github.io/vicecityhub/investigations.html#captain-mendez-who-framed-jason-and-lucia",
@@ -272,22 +272,6 @@
           "created_at": "2026-12-24T07:41:48.204033+00:00"
         },
         {
-          "id": "00000000-0000-4000-8000-080100000010",
-          "title": "Gallo's pardon promise against his deal with Fuentes",
-          "description": "Beebom says Gallo offers Jason and Lucia a presidential pardon by Chapter 5. The video (10:07 to 11:18) compares that promise with the cutscene where Gallo talks to Fuentes: she agrees to help him get his fleet back, she is to receive the drive and delete every copy, and Gallo asks her to stop the investigation into Jason and Lucia, but the pardon is not discussed. That comparison is the video's reading of a scene we have not seen in frames. See the case \"The Collector\" for the card on the pardon only a president can sign. A frame supplied by the owner (capture method not stated) shows the call in a large office with marble busts and a sea view: a man in sunglasses leans back with his feet on the desk, two people sit in front with their backs to the camera, and a monitor shows a woman in a colorful jacket. The subtitle reads \"Camila: Okay, okay. Just deliver the material. Right now.\" This fits the video's statement that the deal is made in front of Jason and Lucia. The frame does not show whether the pardon is discussed or left out.",
-          "item_type": "screenshot",
-          "verification_tag": "THEORY",
-          "source_type": "agent",
-          "author_name": "Hub Analyst Desk",
-          "source_url": "https://www.youtube.com/watch?v=URpElQa4bvI",
-          "map_coords": null,
-          "coords_x": 380,
-          "coords_y": 440,
-          "upvotes_count": 0,
-          "disputes_count": 0,
-          "created_at": "2026-12-24T07:41:48.204033+00:00"
-        },
-        {
           "id": "00000000-0000-4000-8000-080100000012",
           "title": "Hamlet: Méndez demands Jason, Fitzroy says no",
           "description": "Per gta.wiki, after the M7 gang attacks the station, Méndez declares a \"signal six\", sets a perimeter around Hamlet and enters the interrogation room where Deputy Sarah Fitzroy is holding Jason. The video says statewide prosecutor Danica Howard ordered Jason moved there because she feared he would be killed, that Fitzroy refuses to hand him to Méndez because of that order, and that Méndez warns her the area is dangerous before leaving, after which M7 attacks. PowerPyx confirms Howard tells Lucia that without the drive from Gallo they will never be free. The sources differ on the exact order of events. A frame supplied by the owner (capture method not stated) shows an interrogation room: the back of a shaved head in the foreground, a uniformed officer standing at the back, a man in a light shirt at the right, and the subtitle \"Officer: Uh... I can't let you do that. He cannot be transported.\" The subtitle label says only Officer. The video says the speaker is Fitzroy and ties the refusal to the prosecutor's order; this frame shows the refusal and the stated reason, not the order.",
@@ -298,6 +282,22 @@
           "source_url": "https://gta.wiki/w/Aldo_M%C3%A9ndez",
           "map_coords": "Hamlet (per gta.wiki)",
           "coords_x": 1140,
+          "coords_y": 440,
+          "upvotes_count": 0,
+          "disputes_count": 0,
+          "created_at": "2026-12-24T07:41:48.204033+00:00"
+        },
+        {
+          "id": "00000000-0000-4000-8000-080100000010",
+          "title": "Gallo's pardon promise against his deal with Fuentes",
+          "description": "Beebom says Gallo offers Jason and Lucia a presidential pardon by Chapter 5. The video (10:07 to 11:18) compares that promise with the cutscene where Gallo talks to Fuentes: she agrees to help him get his fleet back, she is to receive the drive and delete every copy, and Gallo asks her to stop the investigation into Jason and Lucia, but the pardon is not discussed. That comparison is the video's reading of a scene we have not seen in frames. See the case \"The Collector\" for the card on the pardon only a president can sign. A frame supplied by the owner (capture method not stated) shows the call in a large office with marble busts and a sea view: a man in sunglasses leans back with his feet on the desk, two people sit in front with their backs to the camera, and a monitor shows a woman in a colorful jacket. The subtitle reads \"Camila: Okay, okay. Just deliver the material. Right now.\" This fits the video's statement that the deal is made in front of Jason and Lucia. The frame does not show whether the pardon is discussed or left out. The owner has no other frame of this talk. The fragmentary English captions in the video's own transcript for this scene (10:27 to 10:45) contain \"call your little dog and them to stop\" and \"bring that material over here\" and no mention of a pardon, which fits the video's reading but is garbled auto-caption text, not proof that nothing about a pardon is said.",
+          "item_type": "screenshot",
+          "verification_tag": "THEORY",
+          "source_type": "agent",
+          "author_name": "Hub Analyst Desk",
+          "source_url": "https://www.youtube.com/watch?v=URpElQa4bvI",
+          "map_coords": null,
+          "coords_x": 380,
           "coords_y": 440,
           "upvotes_count": 0,
           "disputes_count": 0,

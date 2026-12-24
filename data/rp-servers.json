@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:58:50.421Z",
+  "generated_at": "2026-12-24T20:00:47.699Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/rp/servers",
   "count": 100,
   "items": [
@@ -23,7 +23,7 @@
       "id": "924774ea-e22a-4db2-afdb-e38672f3d9fe",
       "name": "Fam 2.0 @REBIRTHZVPS",
       "status": "ONLINE",
-      "online_count": 740,
+      "online_count": 728,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -40,7 +40,7 @@
       "id": "fee88f75-0a9a-447f-9f2a-1ac47945bff7",
       "name": "Baylife RP",
       "status": "ONLINE",
-      "online_count": 807,
+      "online_count": 808,
       "max_players": 2040,
       "tags": [
         "Public"
@@ -77,7 +77,7 @@
       "id": "865f3fff-069d-486e-aa4e-077bacf1996d",
       "name": "CIDADE NOBRE",
       "status": "ONLINE",
-      "online_count": 1078,
+      "online_count": 1084,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -116,7 +116,7 @@
       "id": "745a8db5-dab4-4c0c-b51b-1d2558472636",
       "name": "SlaxRP Romania",
       "status": "ONLINE",
-      "online_count": 804,
+      "online_count": 814,
       "max_players": 1400,
       "tags": [
         "Public",
@@ -189,7 +189,7 @@
       "id": "28eac4da-94b9-4f28-a302-fda54a52a9fa",
       "name": "CIDADE SANTA",
       "status": "ONLINE",
-      "online_count": 823,
+      "online_count": 813,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -355,7 +355,7 @@
       "id": "ab537682-6875-4775-be70-da4cf194a8e8",
       "name": "REDSIDE RP V5",
       "status": "ONLINE",
-      "online_count": 268,
+      "online_count": 267,
       "max_players": 1450,
       "tags": [
         "Public",
@@ -416,7 +416,7 @@
       "id": "44564a60-cbb2-48d9-bc17-3b8e30dcb9d5",
       "name": "Unity RP",
       "status": "ONLINE",
-      "online_count": 362,
+      "online_count": 365,
       "max_players": 966,
       "tags": [
         "Public",
@@ -449,7 +449,7 @@
       "id": "4b67e643-61d4-41b4-972d-3046d0def9f1",
       "name": "FLUXO ROLEPLAY OFICIAL",
       "status": "ONLINE",
-      "online_count": 819,
+      "online_count": 790,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -465,7 +465,7 @@
       "id": "b6121bb7-c8cd-4937-b917-59a3971bbf07",
       "name": "NUSA V ROLEPLAY INDONESIA",
       "status": "ONLINE",
-      "online_count": 196,
+      "online_count": 188,
       "max_players": 1000,
       "tags": [
         "Public",
@@ -484,7 +484,7 @@
       "id": "843d8a1c-db83-404e-8a55-ada6fd2d2379",
       "name": "XEN ROLEPLAY NON WHITELIST",
       "status": "ONLINE",
-      "online_count": 314,
+      "online_count": 316,
       "max_players": 999,
       "tags": [
         "Public",
@@ -579,7 +579,7 @@
       "id": "21537fac-ff8e-48b7-be97-815c19906e07",
       "name": "CIDADE MARESIA",
       "status": "ONLINE",
-      "online_count": 452,
+      "online_count": 448,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -597,7 +597,7 @@
       "id": "ff5ab7ad-0642-40be-bc95-124a79aab38c",
       "name": "MALTA RP INAUGUROU",
       "status": "ONLINE",
-      "online_count": 199,
+      "online_count": 198,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -675,7 +675,7 @@
       "id": "2c3cf159-5fcf-4fd8-9d68-e306814105c9",
       "name": "PRO4KINGS ROMANIA",
       "status": "ONLINE",
-      "online_count": 175,
+      "online_count": 179,
       "max_players": 1150,
       "tags": [
         "Public",
@@ -713,7 +713,7 @@
       "id": "991b823e-7793-4063-a2b0-e2ce55affdf1",
       "name": "Focus Roleplay Balkan NAJBOLJI FPS",
       "status": "ONLINE",
-      "online_count": 128,
+      "online_count": 126,
       "max_players": 2048,
       "tags": [
         "Public",
@@ -770,7 +770,7 @@
       "id": "d048f71c-3688-489e-ade0-f21e18702bf5",
       "name": "HighLife Roleplay",
       "status": "ONLINE",
-      "online_count": 100,
+      "online_count": 107,
       "max_players": 400,
       "tags": [
         "Public",
@@ -864,7 +864,7 @@
       "id": "1bff23dc-c6cb-42e2-bae7-b6b122153458",
       "name": "UNITY Legacy #1 #NOUVEAU SERVEUR",
       "status": "ONLINE",
-      "online_count": 373,
+      "online_count": 376,
       "max_players": 900,
       "tags": [
         "Public",
@@ -926,7 +926,7 @@
       "id": "aa0dea9b-16e4-4ce5-84f2-bd65420abcee",
       "name": "SE5 Revolucija Testni",
       "status": "ONLINE",
-      "online_count": 125,
+      "online_count": 119,
       "max_players": 160,
       "tags": [
         "Allowlist",
@@ -948,7 +948,7 @@
       "id": "d6baae31-c1d2-40ab-95a0-bc89577f5fee",
       "name": "STRP Europe",
       "status": "ONLINE",
-      "online_count": 105,
+      "online_count": 103,
       "max_players": 750,
       "tags": [
         "Allowlist",
@@ -968,7 +968,7 @@
       "id": "eb9e3b74-3d70-44c5-801a-30caec2b5a53",
       "name": "FRATWORLD RP FA",
       "status": "ONLINE",
-      "online_count": 115,
+      "online_count": 120,
       "max_players": 1024,
       "tags": [
         "Public",
@@ -1006,7 +1006,7 @@
       "id": "31949378-fd61-4472-972f-7490b75a56f7",
       "name": "HOPE INDONESIA",
       "status": "ONLINE",
-      "online_count": 87,
+      "online_count": 86,
       "max_players": 1000,
       "tags": [
         "Public",
@@ -1107,7 +1107,7 @@
       "id": "949eaf11-0bde-40a5-99c1-ee3caea8ca5e",
       "name": "MyRP.pl",
       "status": "ONLINE",
-      "online_count": 151,
+      "online_count": 152,
       "max_players": 750,
       "tags": [
         "Public",
@@ -1148,7 +1148,7 @@
       "id": "db447061-83b3-4778-bfd0-1fe258bf0b9e",
       "name": "The Palms OPEN NOW OCTOBER 31ST!",
       "status": "ONLINE",
-      "online_count": 101,
+      "online_count": 102,
       "max_players": 500,
       "tags": [
         "Allowlist",
@@ -1167,7 +1167,7 @@
       "id": "82c9edf3-b0ef-489e-8a87-92c95fcb35ea",
       "name": "Legacy Roleplay India Recently Wiped",
       "status": "ONLINE",
-      "online_count": 119,
+      "online_count": 121,
       "max_players": 300,
       "tags": [
         "Public",
@@ -1379,7 +1379,7 @@
       "id": "6886359f-1062-4321-8c1f-2b795b0df314",
       "name": "Rolas Academy ESP",
       "status": "ONLINE",
-      "online_count": 50,
+      "online_count": 48,
       "max_players": 1000,
       "tags": [
         "Public",
@@ -1518,7 +1518,7 @@
       "id": "e7b96839-cd9b-4363-a6a9-30dd9f900e0c",
       "name": "CityLife RP 3.0 FRESH WIPE",
       "status": "ONLINE",
-      "online_count": 76,
+      "online_count": 77,
       "max_players": 300,
       "tags": [
         "Public",
@@ -1575,7 +1575,7 @@
       "id": "e1014164-7444-481f-912c-711bd969046a",
       "name": "Trappin Beginner Friendly",
       "status": "ONLINE",
-      "online_count": 37,
+      "online_count": 38,
       "max_players": 250,
       "tags": [
         "Public",
@@ -1658,7 +1658,7 @@
       "id": "db9bff99-bff3-4924-a213-609f2dc4a707",
       "name": "ROYAL",
       "status": "ONLINE",
-      "online_count": 60,
+      "online_count": 64,
       "max_players": 2048,
       "tags": [
         "Public",
