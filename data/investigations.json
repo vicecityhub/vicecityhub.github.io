@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:30:19.675Z",
+  "generated_at": "2026-12-24T04:39:38.392Z",
   "source": "https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-api/v1/investigations",
   "count": 7,
   "items": [
@@ -243,8 +243,8 @@
           "author_name": "Hub Analyst Desk",
           "source_url": "https://www.gtabase.com/gta-6/missions/day-release",
           "map_coords": "Vice City (yacht and Nine1Nine nightclub)",
-          "coords_x": 760,
-          "coords_y": -40,
+          "coords_x": 779,
+          "coords_y": -73,
           "upvotes_count": 0,
           "disputes_count": 0,
           "created_at": "2026-12-20T16:20:40.52477+00:00"
@@ -339,8 +339,8 @@
           "author_name": "Hub Analyst Desk",
           "source_url": "https://www.powerpyx.com/gta-6-all-endings/",
           "map_coords": null,
-          "coords_x": 760,
-          "coords_y": 440,
+          "coords_x": 735,
+          "coords_y": 432,
           "upvotes_count": 0,
           "disputes_count": 0,
           "created_at": "2026-12-20T16:20:40.52477+00:00"
