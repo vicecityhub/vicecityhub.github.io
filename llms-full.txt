@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2026-12-25T22:25:09.536Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2026-12-26T04:18:34.524Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
@@ -485,7 +485,7 @@ Catalog: GET https://lpglkglhjdqnktybksth.supabase.co/functions/v1/agent-premium
 - **FAZERP BOJÓWKA »WL-OFF« NOWOŚCI𓇻** [ONLINE] — General public FiveM roleplay server (Polish). Built on ESX. Features: police, EMS, jobs, in-game voice. — connect: https://cfx.re/join/j4rljq4
 - **CIDADE MARESIA** [ONLINE] — General public FiveM roleplay server (Portuguese). Built on vRP. Features: racing, in-game voice. — connect: https://cfx.re/join/ym86dj
 - **MALTA RP INAUGUROU** [ONLINE] — General public FiveM roleplay server (Portuguese). Built on vRP. Features: racing, in-game voice. — connect: https://cfx.re/join/exzk3m
-- **Fat Duck Gaming** [ONLINE] — Serious public FiveM roleplay server. Features: police, EMS, gangs, economy, jobs, businesses. — connect: https://cfx.re/join/3y3jjr
+- **Fat Duck Gaming** [OFFLINE] — Serious public FiveM roleplay server. Features: police, EMS, gangs, economy, jobs, businesses. — connect: https://cfx.re/join/3y3jjr
 - **SPAINROL OFICIAL LO QUE QUEDA DE ROL** [ONLINE] — General public FiveM roleplay server (Spanish). Built on ESX. Features: police, EMS, in-game voice. — connect: https://cfx.re/join/epzqqm
 - **LAC The First Generation** [ONLINE] — General public FiveM roleplay server (Korean). Features: police, EMS. — connect: https://cfx.re/join/rz4o6g
 - **PRO4KINGS ROMANIA** [ONLINE] — General public FiveM roleplay server (Romanian). Built on vRP. Features: police, gangs, economy, drugs, in-game voice. — connect: https://cfx.re/join/y8p67j
