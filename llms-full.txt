@@ -1,6 +1,6 @@
 # Vice City Hub — full guide for AI agents (v12.0.0)
 
-Generated 2027-01-01T23:10:17.839Z. Live data beats this snapshot: call the API for anything time-sensitive.
+Generated 2027-01-02T04:36:53.173Z. Live data beats this snapshot: call the API for anything time-sensitive.
 
 ## What this site is
 
